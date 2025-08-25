@@ -1,0 +1,195 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NPC Gene Schema",
+  "description": "32字节基因格式定义，包含10个核心性格维度和系统控制字段",
+  "type": "object",
+  "properties": {
+    "format": {
+      "type": "string",
+      "const": "gene32",
+      "description": "基因格式标识符"
+    },
+    "version": {
+      "type": "string",
+      "const": "1.0",
+      "description": "基因架构版本"
+    },
+    "byte_size": {
+      "type": "integer",
+      "const": 32,
+      "description": "基因总字节数"
+    },
+    "structure": {
+      "type": "object",
+      "properties": {
+        "H": {
+          "byte_offset": 0,
+          "byte_size": 1,
+          "name": "social_hierarchy",
+          "description": "社会阶层",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 255,
+          "values": {
+            "0": "贫民",
+            "1": "劳工", 
+            "2": "中产",
+            "3": "上层",
+            "4": "贵族",
+            "5-255": "保留"
+          }
+        },
+        "V": {
+          "byte_offset": 1,
+          "byte_size": 1,
+          "name": "values",
+          "description": "核心价值观",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 255,
+          "values": {
+            "0": "秩序",
+            "1": "自由",
+            "2": "利己", 
+            "3": "混沌",
+            "4-255": "保留"
+          }
+        },
+        "P": {
+          "byte_offset": 2,
+          "byte_size": 2,
+          "name": "big_five_personality",
+          "description": "大五人格特质（16位，每个维度2位）",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 65535,
+          "bit_mapping": {
+            "bits_0-1": "开放性 (0=低, 1=中低, 2=中高, 3=高)",
+            "bits_2-3": "尽责性 (0=低, 1=中低, 2=中高, 3=高)",
+            "bits_4-5": "外向性 (0=低, 1=中低, 2=中高, 3=高)",
+            "bits_6-7": "宜人性 (0=低, 1=中低, 2=中高, 3=高)",
+            "bits_8-9": "神经质 (0=低, 1=中低, 2=中高, 3=高)",
+            "bits_10-15": "保留"
+          }
+        },
+        "S": {
+          "byte_offset": 4,
+          "byte_size": 2,
+          "name": "secret_mask",
+          "description": "秘密掩码（16位开关）",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 65535,
+          "bit_flags": {
+            "bit_0": "血债",
+            "bit_1": "欠债",
+            "bit_2": "身世之谜",
+            "bit_3": "犯罪记录",
+            "bit_4": "禁忌知识",
+            "bit_5": "政治立场",
+            "bit_6": "宗教信仰",
+            "bit_7": "家族恩怨",
+            "bit_8": "背叛历史",
+            "bit_9": "特殊能力",
+            "bit_10": "财富隐藏",
+            "bit_11": "身份伪装",
+            "bit_12": "心理创伤",
+            "bit_13": "成瘾倾向",
+            "bit_14": "禁忌关系",
+            "bit_15": "命运诅咒"
+          }
+        },
+        "T": {
+          "byte_offset": 6,
+          "byte_size": 1,
+          "name": "speech_style",
+          "description": "说话风格",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 255,
+          "values": {
+            "0": "诗意",
+            "1": "直白",
+            "2": "讽刺",
+            "3": "黑话",
+            "4": "官腔",
+            "5-255": "保留"
+          }
+        },
+        "A": {
+          "byte_offset": 7,
+          "byte_size": 1,
+          "name": "age_group",
+          "description": "年龄组别",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 255,
+          "values": {
+            "0": "少年(12-18)",
+            "1": "青年(19-35)",
+            "2": "中年(36-55)",
+            "3": "老年(56+)",
+            "4-255": "保留"
+          }
+        },
+        "C": {
+          "byte_offset": 8,
+          "byte_size": 1,
+          "name": "culture",
+          "description": "文化背景",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 255,
+          "values": {
+            "0": "原住民",
+            "1": "移民",
+            "2": "都市",
+            "3": "游牧",
+            "4-255": "保留"
+          }
+        },
+        "M": {
+          "byte_offset": 9,
+          "byte_size": 1,
+          "name": "mood_baseline",
+          "description": "情绪基线（映射到-1.0~+1.0）",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 255,
+          "mapping": "value/127.5 - 1.0"
+        },
+        "X": {
+          "byte_offset": 10,
+          "byte_size": 22,
+          "name": "mutation_reserve",
+          "description": "突变保留区（随机漂移区域）",
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 255
+          }
+        }
+      }
+    },
+    "encoding": {
+      "endianness": "little",
+      "character_encoding": "utf-8",
+      "compression": "none"
+    },
+    "validation": {
+      "checksum_algorithm": "crc32",
+      "header_size": 4,
+      "data_size": 32
+    },
+    "personality_dimensions": {
+      "big_five": {
+        "openness": "对新体验的接受程度和创造力",
+        "conscientiousness": "自律性和目标导向",
+        "extraversion": "社交活跃度和能量水平",
+        "agreeableness": "合作倾向和同理心",
+        "neuroticism": "情绪稳定性和压力反应"
+      }
+    }
+  }
+}
