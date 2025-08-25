@@ -1,0 +1,250 @@
+{
+  "cluster_id": 112,
+  "npc_ids": [
+    1120,
+    1121,
+    1122,
+    1123,
+    1124,
+    1125,
+    1126,
+    1127,
+    1128,
+    1129
+  ],
+  "geography": {
+    "region": "riverside_market",
+    "geographic_weights": {
+      "riverside_market": 1.0,
+      "dock_area": 0.5725753188738739,
+      "upper_district": 0.3817740390874506,
+      "slums": 0.24061882870383836,
+      "commercial_district": 0.3984599421653378
+    },
+    "internal_features": {
+      "population_density": 0.64710063601826,
+      "economic_activity": 0.8766287217996498,
+      "social_cohesion": 0.4956077505587039,
+      "infrastructure_quality": 0.9998461828605161,
+      "environmental_conditions": 0.36197854785060285
+    },
+    "accessibility_score": 0.7829766582553445
+  },
+  "information_diffusion": {
+    "neighborhood_network": {
+      "connection_strength": 0.4561770615667335,
+      "trust_level": 0.6774772311075143,
+      "communication_frequency": 0.5161719034997669,
+      "shared_interests": 0.5966679000548714
+    },
+    "trade_routes": {
+      "commercial_activity": 0.7673843885577485,
+      "trade_volume": 0.32336616576712574,
+      "market_access": 0.44762269759624995,
+      "merchant_networks": 0.3946933545892361
+    },
+    "secret_networks": {
+      "information_flow": 0.5610645318085035,
+      "gossip_channels": 0.8334842528130713,
+      "hidden_connections": 0.3153949475179537,
+      "information_reliability": 0.46055525435547195
+    },
+    "diffusion_rates": {
+      "news_spread": 0.7027361426232637,
+      "rumor_propagation": 0.15225699848053856,
+      "official_information": 0.2544326646545384,
+      "cultural_exchange": 0.11579188590747455
+    }
+  },
+  "traffic_patterns": {
+    "daily_commute": {
+      "morning_peak": {
+        "volume": 1.439058421976315,
+        "duration_hours": 3.7200435510435437,
+        "main_destinations": [
+          "riverside_market",
+          "dock_area",
+          "commercial_district"
+        ]
+      },
+      "evening_peak": {
+        "volume": 1.434257025007248,
+        "duration_hours": 3.991371357890008,
+        "main_destinations": [
+          "upper_district",
+          "slums",
+          "commercial_district"
+        ]
+      },
+      "off_peak": {
+        "volume": 0.43704020287934553,
+        "activity_level": 0.4015310251659061
+      }
+    },
+    "market_day": {
+      "frequency_weekly": 1,
+      "peak_volume": 2.750289256724857,
+      "duration_hours": 8.272621229196734,
+      "visitor_origin_distribution": {
+        "riverside_market": 0.3,
+        "dock_area": 0.2,
+        "upper_district": 0.15,
+        "slums": 0.15,
+        "commercial_district": 0.2
+      },
+      "economic_activity_multiplier": 2.0379440390261427
+    },
+    "festival": {
+      "frequency_yearly": 6,
+      "peak_volume": 5.140115605618693,
+      "duration_days": 3,
+      "celebration_type": "religious",
+      "social_gathering_intensity": 0.7978200405616231
+    }
+  },
+  "internal_secrets": {
+    "blood_debt": {
+      "prevalence": 0.03,
+      "severity": 0.8848511873582547,
+      "awareness_level": 0.6823183457649703,
+      "propagation_resistance": 0.4950390153080933
+    },
+    "financial_debt": {
+      "prevalence": 0.03,
+      "severity": 0.549140259832493,
+      "awareness_level": 0.24221918763059194,
+      "propagation_resistance": 0.5107872302175092
+    },
+    "hidden_identity": {
+      "prevalence": 0.03,
+      "severity": 0.6060688649057565,
+      "awareness_level": 0.4348577223688488,
+      "propagation_resistance": 0.8044079621394233
+    },
+    "criminal_record": {
+      "prevalence": 0.03,
+      "severity": 0.6846805919341197,
+      "awareness_level": 0.3316214894676839,
+      "propagation_resistance": 0.8427493900341889
+    },
+    "forbidden_knowledge": {
+      "prevalence": 0.03,
+      "severity": 0.4905949194338301,
+      "awareness_level": 0.6015146812685191,
+      "propagation_resistance": 0.5021174748203261
+    },
+    "political_stance": {
+      "prevalence": 0.03,
+      "severity": 0.5531296062582608,
+      "awareness_level": 0.10452964922929975,
+      "propagation_resistance": 0.8872089785219299
+    },
+    "religious_beliefs": {
+      "prevalence": 0.03,
+      "severity": 0.3703632395269654,
+      "awareness_level": 0.7507768971052236,
+      "propagation_resistance": 0.8080133177867481
+    },
+    "family_feud": {
+      "prevalence": 0.03,
+      "severity": 0.9084855719583864,
+      "awareness_level": 0.37081539880547365,
+      "propagation_resistance": 0.7832262361338695
+    },
+    "betrayal_history": {
+      "prevalence": 0.03,
+      "severity": 0.5108747324076099,
+      "awareness_level": 0.2381031927546401,
+      "propagation_resistance": 0.32782649931662944
+    },
+    "special_abilities": {
+      "prevalence": 0.03,
+      "severity": 0.2828965964010526,
+      "awareness_level": 0.3125401616795933,
+      "propagation_resistance": 0.632339683306673
+    },
+    "hidden_wealth": {
+      "prevalence": 0.03,
+      "severity": 0.33863954593796675,
+      "awareness_level": 0.6406886542602099,
+      "propagation_resistance": 0.8909555082758756
+    },
+    "identity_disguise": {
+      "prevalence": 0.03,
+      "severity": 0.9591218640999315,
+      "awareness_level": 0.31834208663422214,
+      "propagation_resistance": 0.41764337771593724
+    },
+    "psychological_trauma": {
+      "prevalence": 0.03,
+      "severity": 0.4569429219435479,
+      "awareness_level": 0.2593549901754467,
+      "propagation_resistance": 0.5278381697334193
+    },
+    "addiction_tendencies": {
+      "prevalence": 0.03,
+      "severity": 0.5521114059961434,
+      "awareness_level": 0.7792148776877419,
+      "propagation_resistance": 0.8174276437606971
+    },
+    "forbidden_relationships": {
+      "prevalence": 0.03,
+      "severity": 0.7662586614948095,
+      "awareness_level": 0.5646118442716468,
+      "propagation_resistance": 0.894272606381296
+    }
+  },
+  "story_beats": [
+    {
+      "theme": "commerce",
+      "intensity": 0.9385406802224032,
+      "duration": "brief",
+      "participants_involved": 2,
+      "impact_scope": "regional",
+      "emotional_tone": "tense",
+      "development_stage": "climax"
+    },
+    {
+      "theme": "commerce",
+      "intensity": 0.5321032844824701,
+      "duration": "extended",
+      "participants_involved": 8,
+      "impact_scope": "local",
+      "emotional_tone": "mysterious",
+      "development_stage": "resolution"
+    },
+    {
+      "theme": "news_spread",
+      "intensity": 0.5007866673654107,
+      "duration": "brief",
+      "participants_involved": 5,
+      "impact_scope": "cluster_wide",
+      "emotional_tone": "mysterious",
+      "development_stage": "resolution"
+    },
+    {
+      "theme": "news_spread",
+      "intensity": 0.741469252594148,
+      "duration": "extended",
+      "participants_involved": 8,
+      "impact_scope": "local",
+      "emotional_tone": "mysterious",
+      "development_stage": "emerging"
+    },
+    {
+      "theme": "commerce",
+      "intensity": 0.8690415569609107,
+      "duration": "extended",
+      "participants_involved": 4,
+      "impact_scope": "regional",
+      "emotional_tone": "mysterious",
+      "development_stage": "developing"
+    }
+  ],
+  "metadata": {
+    "generation_timestamp": "2025-08-25",
+    "topology_version": "1.0",
+    "total_npcs": 10,
+    "primary_region": "riverside_market"
+  }
+}
