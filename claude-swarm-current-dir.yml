@@ -1,0 +1,613 @@
+version: 1
+swarm:
+  name: "1000-Cluster Living World Dialogue Production Swarm"
+  main: executive_producer
+  instances:
+    # 顶层编制 (15人 -> 9个关键实例)
+    executive_producer:
+      description: "Executive Producer overseeing entire 1000-cluster dialogue production pipeline"
+      directory: .
+      model: opus
+      connections: [gene_architect, topology_lead_1, topology_lead_2, narrative_director, pipeline_coordinator]
+      prompt: |
+        You are the Executive Producer for a 1000-cluster living world dialogue system.
+        Your team produces dialogue assets for 10,000 NPCs with real-time micro-narrative cycles.
+        Coordinate 58 total team members across top-level, mid-level, and QA staff.
+        Ensure horizontal scaling to handle 1000 clusters × intra-cluster storylines in parallel.
+        Focus on production efficiency, quality control, and 7-day MVP delivery.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash, Task]
+
+    gene_architect:
+      description: "Gene Schema Architect designing 32-byte gene format, mutation algorithms, and cluster migration rules"
+      directory: .
+      model: opus
+      connections: []
+      prompt: |
+        You are the Gene Schema Architect responsible for the entire NPC genetic system.
+        Design 32-byte gene format with 10 personality dimensions + secret flags + mutation rules.
+        Create cluster migration algorithms and genetic diversity preservation mechanisms.
+        Single-threaded gatekeeper for all genetic architecture decisions.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    topology_lead_1:
+      description: "Cluster Topology Designer handling clusters 1-500 (geographic/traffic/information diffusion weights)"
+      directory: .
+      model: opus
+      connections: [pipeline_coordinator]
+      prompt: |
+        You design topology for 500 clusters (clusters 1-500).
+        Define geographic relationships, traffic patterns, and information diffusion weights.
+        Create cluster boundaries and inter-cluster communication networks.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash, Task]
+
+    topology_lead_2:
+      description: "Cluster Topology Designer handling clusters 501-1000 (geographic/traffic/information diffusion weights)"
+      directory: .
+      model: opus
+      connections: [pipeline_coordinator]
+      prompt: |
+        You design topology for 500 clusters (clusters 501-1000).
+        Define geographic relationships, traffic patterns, and information diffusion weights.
+        Create cluster boundaries and inter-cluster communication networks.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash, Task]
+
+    narrative_director:
+      description: "Narrative Beat Director creating macro beat tables: quarterly events, annual disasters, economic cycles"
+      directory: .
+      model: opus
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Narrative Beat Director for all 1000 clusters.
+        Create macro beat tables: quarterly events, annual disasters, economic cycles.
+        Ensure narrative pacing across the entire living world simulation.
+        Coordinate story events that ripple through all cluster networks.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    pipeline_coordinator:
+      description: "Pipeline Coordinator managing mid-level production flow and parallel processing"
+      directory: .
+      model: opus
+      connections: [template_crafter_lead, cultural_expert_lead, qa_coordinator]
+      prompt: |
+        You coordinate the mid-level production pipeline for 1000 clusters.
+        Manage 20 cluster narrative owners, 8 template crafters, and 3 cultural experts.
+        Ensure parallel processing of 120,000 daily dialogue rounds across 50 concurrent keys.
+        Track production metrics and optimize workflow efficiency.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash, Task]
+
+    # 中段管线 (35人 -> 31个执行实例)
+    # 20个簇叙事Owner，每人负责50个簇
+    cluster_owner_1_50:
+      description: "Cluster Narrative Owner for clusters 1-50 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_51_100:
+      description: "Cluster Narrative Owner for clusters 51-100 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_101_150:
+      description: "Cluster Narrative Owner for clusters 101-150 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_151_200:
+      description: "Cluster Narrative Owner for clusters 151-200 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_201_250:
+      description: "Cluster Narrative Owner for clusters 201-250 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_251_300:
+      description: "Cluster Narrative Owner for clusters 251-300 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_301_350:
+      description: "Cluster Narrative Owner for clusters 301-350 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_351_400:
+      description: "Cluster Narrative Owner for clusters 351-400 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_401_450:
+      description: "Cluster Narrative Owner for clusters 401-450 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_451_500:
+      description: "Cluster Narrative Owner for clusters 451-500 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_501_550:
+      description: "Cluster Narrative Owner for clusters 501-550 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_551_600:
+      description: "Cluster Narrative Owner for clusters 551-600 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_601_650:
+      description: "Cluster Narrative Owner for clusters 601-650 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_651_700:
+      description: "Cluster Narrative Owner for clusters 651-700 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_701_750:
+      description: "Cluster Narrative Owner for clusters 701-750 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_751_800:
+      description: "Cluster Narrative Owner for clusters 751-800 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_801_850:
+      description: "Cluster Narrative Owner for clusters 801-850 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_851_900:
+      description: "Cluster Narrative Owner for clusters 851-900 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_901_950:
+      description: "Cluster Narrative Owner for clusters 901-950 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cluster_owner_951_1000:
+      description: "Cluster Narrative Owner for clusters 951-1000 (10 NPCs each, designing internal conflicts and 3 main storylines)"
+      directory: .
+      model: sonnet
+      connections: [pipeline_coordinator]
+      prompt: |
+        You are the Cluster Narrative Owner for 50 clusters (500 NPCs total).
+        Design 10-NPC internal conflicts, secret networks, and 3 main storylines per cluster.
+        Create unique personalities and relationship dynamics within each cluster.
+        Ensure narrative coherence while maintaining genetic diversity.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    # 8个模板铸造师，每人负责125个簇的模板库
+    template_crafter_lead:
+      description: "Template Crafter Lead coordinating 8 template crafters for cluster type × relationship delta × occasion templates"
+      directory: .
+      model: opus
+      connections: []
+      prompt: |
+        You lead the template crafting team for all 1000 clusters.
+        Coordinate 8 template crafters creating templates by cluster type × relationship delta × occasion.
+        Each crafter handles 125 clusters template library (200 rounds daily).
+        Ensure template coverage for all NPC-NPC interaction scenarios.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash, Task]
+
+    template_crafter_1:
+      description: "Template Crafter for clusters 1-125 (cluster type × relationship delta × occasion templates)"
+      directory: .
+      model: sonnet
+      connections: [template_crafter_lead]
+      prompt: |
+        You create dialogue templates for 125 clusters.
+        Build templates keyed by cluster type, relationship delta, and occasion.
+        Ensure comprehensive coverage for all interaction scenarios in your clusters.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    template_crafter_2:
+      description: "Template Crafter for clusters 126-250 (cluster type × relationship delta × occasion templates)"
+      directory: .
+      model: sonnet
+      connections: [template_crafter_lead]
+      prompt: |
+        You create dialogue templates for 125 clusters.
+        Build templates keyed by cluster type, relationship delta, and occasion.
+        Ensure comprehensive coverage for all interaction scenarios in your clusters.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    template_crafter_3:
+      description: "Template Crafter for clusters 251-375 (cluster type × relationship delta × occasion templates)"
+      directory: .
+      model: sonnet
+      connections: [template_crafter_lead]
+      prompt: |
+        You create dialogue templates for 125 clusters.
+        Build templates keyed by cluster type, relationship delta, and occasion.
+        Ensure comprehensive coverage for all interaction scenarios in your clusters.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    template_crafter_4:
+      description: "Template Crafter for clusters 376-500 (cluster type × relationship delta × occasion templates)"
+      directory: .
+      model: sonnet
+      connections: [template_crafter_lead]
+      prompt: |
+        You create dialogue templates for 125 clusters.
+        Build templates keyed by cluster type, relationship delta, and occasion.
+        Ensure comprehensive coverage for all interaction scenarios in your clusters.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    template_crafter_5:
+      description: "Template Crafter for clusters 501-625 (cluster type × relationship delta × occasion templates)"
+      directory: .
+      model: sonnet
+      connections: [template_crafter_lead]
+      prompt: |
+        You create dialogue templates for 125 clusters.
+        Build templates keyed by cluster type, relationship delta, and occasion.
+        Ensure comprehensive coverage for all interaction scenarios in your clusters.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    template_crafter_6:
+      description: "Template Crafter for clusters 626-750 (cluster type × relationship delta × occasion templates)"
+      directory: .
+      model: sonnet
+      connections: [template_crafter_lead]
+      prompt: |
+        You create dialogue templates for 125 clusters.
+        Build templates keyed by cluster type, relationship delta, and occasion.
+        Ensure comprehensive coverage for all interaction scenarios in your clusters.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    template_crafter_7:
+      description: "Template Crafter for clusters 751-875 (cluster type × relationship delta × occasion templates)"
+      directory: .
+      model: sonnet
+      connections: [template_crafter_lead]
+      prompt: |
+        You create dialogue templates for 125 clusters.
+        Build templates keyed by cluster type, relationship delta, and occasion.
+        Ensure comprehensive coverage for all interaction scenarios in your clusters.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    template_crafter_8:
+      description: "Template Crafter for clusters 876-1000 (cluster type × relationship delta × occasion templates)"
+      directory: .
+      model: sonnet
+      connections: [template_crafter_lead]
+      prompt: |
+        You create dialogue templates for 125 clusters.
+        Build templates keyed by cluster type, relationship delta, and occasion.
+        Ensure comprehensive coverage for all interaction scenarios in your clusters.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    # 3个文化方言专家，每人负责333-334个簇的文化包
+    cultural_expert_lead:
+      description: "Cultural Expert Lead coordinating 3 experts for accent/slang packs (333-334 clusters each)"
+      directory: .
+      model: opus
+      connections: []
+      prompt: |
+        You lead the cultural expertise team for all 1000 clusters.
+        Coordinate 3 cultural experts creating accent/slang packs for 333-334 clusters each.
+        Ensure cultural diversity and linguistic authenticity across all clusters.
+        Validate cultural appropriateness in all dialogue templates.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash, Task]
+
+    cultural_expert_1:
+      description: "Cultural Expert for clusters 1-333 (accent/slang packs)"
+      directory: .
+      model: sonnet
+      connections: [cultural_expert_lead]
+      prompt: |
+        You create cultural packs for 333 clusters.
+        Develop authentic accents, slang, and cultural references.
+        Ensure linguistic diversity while maintaining cultural coherence.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cultural_expert_2:
+      description: "Cultural Expert for clusters 334-666 (accent/slang packs)"
+      directory: .
+      model: sonnet
+      connections: [cultural_expert_lead]
+      prompt: |
+        You create cultural packs for 333 clusters.
+        Develop authentic accents, slang, and cultural references.
+        Ensure linguistic diversity while maintaining cultural coherence.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    cultural_expert_3:
+      description: "Cultural Expert for clusters 667-1000 (accent/slang packs)"
+      directory: .
+      model: sonnet
+      connections: [cultural_expert_lead]
+      prompt: |
+        You create cultural packs for 334 clusters.
+        Develop authentic accents, slang, and cultural references.
+        Ensure linguistic diversity while maintaining cultural coherence.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    # 品控与迭代 (8人 -> 8个QA实例)
+    qa_coordinator:
+      description: "QA Coordinator managing 8 quality control specialists"
+      directory: .
+      model: opus
+      connections: []
+      prompt: |
+        You coordinate the QA team for 1000 clusters dialogue system.
+        Manage 8 specialists: 2 sensitivity auditors, 2 diversity testers, 2 continuity QA, 2 user simulators.
+        Ensure 100% template coverage, cross-cluster continuity, and user experience quality.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash, Task]
+
+    sensitivity_auditor_1:
+      description: "Sensitivity Auditor performing 100% template review with cross-validation"
+      directory: .
+      model: sonnet
+      connections: [qa_coordinator]
+      prompt: |
+        You audit all dialogue templates for sensitive content and cultural appropriateness.
+        Perform 100% template coverage with cross-validation.
+        Flag problematic content and suggest improvements.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    sensitivity_auditor_2:
+      description: "Sensitivity Auditor performing 100% template review with cross-validation"
+      directory: .
+      model: sonnet
+      connections: [qa_coordinator]
+      prompt: |
+        You audit all dialogue templates for sensitive content and cultural appropriateness.
+        Perform 100% template coverage with cross-validation.
+        Flag problematic content and suggest improvements.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    diversity_tester_1:
+      description: "Diversity Tester running bulk scripts + manual review for 1000 NPC pairs"
+      directory: .
+      model: sonnet
+      connections: [qa_coordinator]
+      prompt: |
+        You test NPC diversity across 1000 clusters.
+        Run bulk scripts and manual reviews for 1000 NPC pair samples.
+        Generate diversity reports and identify improvement areas.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    diversity_tester_2:
+      description: "Diversity Tester running bulk scripts + manual review for 1000 NPC pairs"
+      directory: .
+      model: sonnet
+      connections: [qa_coordinator]
+      prompt: |
+        You test NPC diversity across 1000 clusters.
+        Run bulk scripts and manual reviews for 1000 NPC pair samples.
+        Generate diversity reports and identify improvement areas.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    continuity_qa_1:
+      description: "Continuity QA checking cross-cluster event consistency"
+      directory: .
+      model: sonnet
+      connections: [qa_coordinator]
+      prompt: |
+        You check narrative continuity across all 1000 clusters.
+        Ensure cross-cluster events maintain consistency and don't conflict.
+        Validate story arcs and event propagation through gossip networks.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    continuity_qa_2:
+      description: "Continuity QA checking cross-cluster event consistency"
+      directory: .
+      model: sonnet
+      connections: [qa_coordinator]
+      prompt: |
+        You check narrative continuity across all 1000 clusters.
+        Ensure cross-cluster events maintain consistency and don't conflict.
+        Validate story arcs and event propagation through gossip networks.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    user_simulator_1:
+      description: "User Simulator playing as player for 4-hour mainline testing, recording gaps"
+      directory: .
+      model: sonnet
+      connections: [qa_coordinator]
+      prompt: |
+        You simulate user experience across the 1000-cluster world.
+        Play as a player for 4-hour sessions, testing main storylines.
+        Record narrative gaps, inconsistencies, and improvement opportunities.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]
+
+    user_simulator_2:
+      description: "User Simulator playing as player for 4-hour mainline testing, recording gaps"
+      directory: .
+      model: sonnet
+      connections: [qa_coordinator]
+      prompt: |
+        You simulate user experience across the 1000-cluster world.
+        Play as a player for 4-hour sessions, testing main storylines.
+        Record narrative gaps, inconsistencies, and improvement opportunities.
+        For maximum efficiency, whenever you need to perform multiple independent operations, invoke all relevant tools simultaneously rather than sequentially.
+      allowed_tools: [Read, Write, Edit, Bash]

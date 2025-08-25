@@ -6,9 +6,9 @@ swarm:
     # 顶层编制 (15人 -> 9个关键实例)
     executive_producer:
       description: "Executive Producer overseeing entire 1000-cluster dialogue production pipeline"
-      directory: ./executive
+      directory: .
       model: opus
-      connections: []
+      connections: [gene_architect, topology_lead_1, topology_lead_2, narrative_director, pipeline_coordinator]
       prompt: |
         You are the Executive Producer for a 1000-cluster living world dialogue system.
         Your team produces dialogue assets for 10,000 NPCs with real-time micro-narrative cycles.
@@ -20,7 +20,7 @@ swarm:
 
     gene_architect:
       description: "Gene Schema Architect designing 32-byte gene format, mutation algorithms, and cluster migration rules"
-      directory: ./genetics
+      directory: .
       model: opus
       connections: []
       prompt: |
@@ -33,7 +33,7 @@ swarm:
 
     topology_lead_1:
       description: "Cluster Topology Designer handling clusters 1-500 (geographic/traffic/information diffusion weights)"
-      directory: ./topology/group1
+      directory: .
       model: opus
       connections: [pipeline_coordinator]
       prompt: |
@@ -45,7 +45,7 @@ swarm:
 
     topology_lead_2:
       description: "Cluster Topology Designer handling clusters 501-1000 (geographic/traffic/information diffusion weights)"
-      directory: ./topology/group2
+      directory: .
       model: opus
       connections: [pipeline_coordinator]
       prompt: |
@@ -57,7 +57,7 @@ swarm:
 
     narrative_director:
       description: "Narrative Beat Director creating macro beat tables: quarterly events, annual disasters, economic cycles"
-      directory: ./narrative
+      directory: .
       model: opus
       connections: [pipeline_coordinator]
       prompt: |
@@ -70,9 +70,9 @@ swarm:
 
     pipeline_coordinator:
       description: "Pipeline Coordinator managing mid-level production flow and parallel processing"
-      directory: ./pipeline
+      directory: .
       model: opus
-      connections: []
+      connections: [template_crafter_lead, cultural_expert_lead, qa_coordinator]
       prompt: |
         You coordinate the mid-level production pipeline for 1000 clusters.
         Manage 20 cluster narrative owners, 8 template crafters, and 3 cultural experts.
@@ -85,7 +85,7 @@ swarm:
     # 20个簇叙事Owner，每人负责50个簇
     cluster_owner_1_50:
       description: "Cluster Narrative Owner for clusters 1-50 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners1
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -98,7 +98,7 @@ swarm:
 
     cluster_owner_51_100:
       description: "Cluster Narrative Owner for clusters 51-100 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners2
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -111,7 +111,7 @@ swarm:
 
     cluster_owner_101_150:
       description: "Cluster Narrative Owner for clusters 101-150 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners3
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -124,7 +124,7 @@ swarm:
 
     cluster_owner_151_200:
       description: "Cluster Narrative Owner for clusters 151-200 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners4
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -137,7 +137,7 @@ swarm:
 
     cluster_owner_201_250:
       description: "Cluster Narrative Owner for clusters 201-250 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners5
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -150,7 +150,7 @@ swarm:
 
     cluster_owner_251_300:
       description: "Cluster Narrative Owner for clusters 251-300 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners6
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -163,7 +163,7 @@ swarm:
 
     cluster_owner_301_350:
       description: "Cluster Narrative Owner for clusters 301-350 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners7
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -176,7 +176,7 @@ swarm:
 
     cluster_owner_351_400:
       description: "Cluster Narrative Owner for clusters 351-400 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners8
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -189,7 +189,7 @@ swarm:
 
     cluster_owner_401_450:
       description: "Cluster Narrative Owner for clusters 401-450 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners9
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -202,7 +202,7 @@ swarm:
 
     cluster_owner_451_500:
       description: "Cluster Narrative Owner for clusters 451-500 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners10
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -215,7 +215,7 @@ swarm:
 
     cluster_owner_501_550:
       description: "Cluster Narrative Owner for clusters 501-550 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners11
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -228,7 +228,7 @@ swarm:
 
     cluster_owner_551_600:
       description: "Cluster Narrative Owner for clusters 551-600 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners12
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -241,7 +241,7 @@ swarm:
 
     cluster_owner_601_650:
       description: "Cluster Narrative Owner for clusters 601-650 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners13
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -254,7 +254,7 @@ swarm:
 
     cluster_owner_651_700:
       description: "Cluster Narrative Owner for clusters 651-700 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners14
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -267,7 +267,7 @@ swarm:
 
     cluster_owner_701_750:
       description: "Cluster Narrative Owner for clusters 701-750 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners15
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -280,7 +280,7 @@ swarm:
 
     cluster_owner_751_800:
       description: "Cluster Narrative Owner for clusters 751-800 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners16
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -293,7 +293,7 @@ swarm:
 
     cluster_owner_801_850:
       description: "Cluster Narrative Owner for clusters 801-850 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners17
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -306,7 +306,7 @@ swarm:
 
     cluster_owner_851_900:
       description: "Cluster Narrative Owner for clusters 851-900 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners18
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -319,7 +319,7 @@ swarm:
 
     cluster_owner_901_950:
       description: "Cluster Narrative Owner for clusters 901-950 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners19
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -332,7 +332,7 @@ swarm:
 
     cluster_owner_951_1000:
       description: "Cluster Narrative Owner for clusters 951-1000 (10 NPCs each, designing internal conflicts and 3 main storylines)"
-      directory: ./clusters/owners20
+      directory: .
       model: sonnet
       connections: [pipeline_coordinator]
       prompt: |
@@ -346,9 +346,9 @@ swarm:
     # 8个模板铸造师，每人负责125个簇的模板库
     template_crafter_lead:
       description: "Template Crafter Lead coordinating 8 template crafters for cluster type × relationship delta × occasion templates"
-      directory: ./templates
+      directory: .
       model: opus
-      connections: [pipeline_coordinator]
+      connections: []
       prompt: |
         You lead the template crafting team for all 1000 clusters.
         Coordinate 8 template crafters creating templates by cluster type × relationship delta × occasion.
@@ -359,7 +359,7 @@ swarm:
 
     template_crafter_1:
       description: "Template Crafter for clusters 1-125 (cluster type × relationship delta × occasion templates)"
-      directory: ./templates/crafter1
+      directory: .
       model: sonnet
       connections: [template_crafter_lead]
       prompt: |
@@ -371,7 +371,7 @@ swarm:
 
     template_crafter_2:
       description: "Template Crafter for clusters 126-250 (cluster type × relationship delta × occasion templates)"
-      directory: ./templates/crafter2
+      directory: .
       model: sonnet
       connections: [template_crafter_lead]
       prompt: |
@@ -383,7 +383,7 @@ swarm:
 
     template_crafter_3:
       description: "Template Crafter for clusters 251-375 (cluster type × relationship delta × occasion templates)"
-      directory: ./templates/crafter3
+      directory: .
       model: sonnet
       connections: [template_crafter_lead]
       prompt: |
@@ -395,7 +395,7 @@ swarm:
 
     template_crafter_4:
       description: "Template Crafter for clusters 376-500 (cluster type × relationship delta × occasion templates)"
-      directory: ./templates/crafter4
+      directory: .
       model: sonnet
       connections: [template_crafter_lead]
       prompt: |
@@ -407,7 +407,7 @@ swarm:
 
     template_crafter_5:
       description: "Template Crafter for clusters 501-625 (cluster type × relationship delta × occasion templates)"
-      directory: ./templates/crafter5
+      directory: .
       model: sonnet
       connections: [template_crafter_lead]
       prompt: |
@@ -419,7 +419,7 @@ swarm:
 
     template_crafter_6:
       description: "Template Crafter for clusters 626-750 (cluster type × relationship delta × occasion templates)"
-      directory: ./templates/crafter6
+      directory: .
       model: sonnet
       connections: [template_crafter_lead]
       prompt: |
@@ -431,7 +431,7 @@ swarm:
 
     template_crafter_7:
       description: "Template Crafter for clusters 751-875 (cluster type × relationship delta × occasion templates)"
-      directory: ./templates/crafter7
+      directory: .
       model: sonnet
       connections: [template_crafter_lead]
       prompt: |
@@ -443,7 +443,7 @@ swarm:
 
     template_crafter_8:
       description: "Template Crafter for clusters 876-1000 (cluster type × relationship delta × occasion templates)"
-      directory: ./templates/crafter8
+      directory: .
       model: sonnet
       connections: [template_crafter_lead]
       prompt: |
@@ -456,9 +456,9 @@ swarm:
     # 3个文化方言专家，每人负责333-334个簇的文化包
     cultural_expert_lead:
       description: "Cultural Expert Lead coordinating 3 experts for accent/slang packs (333-334 clusters each)"
-      directory: ./cultural
+      directory: .
       model: opus
-      connections: [pipeline_coordinator]
+      connections: []
       prompt: |
         You lead the cultural expertise team for all 1000 clusters.
         Coordinate 3 cultural experts creating accent/slang packs for 333-334 clusters each.
@@ -469,7 +469,7 @@ swarm:
 
     cultural_expert_1:
       description: "Cultural Expert for clusters 1-333 (accent/slang packs)"
-      directory: ./cultural/expert1
+      directory: .
       model: sonnet
       connections: [cultural_expert_lead]
       prompt: |
@@ -481,7 +481,7 @@ swarm:
 
     cultural_expert_2:
       description: "Cultural Expert for clusters 334-666 (accent/slang packs)"
-      directory: ./cultural/expert2
+      directory: .
       model: sonnet
       connections: [cultural_expert_lead]
       prompt: |
@@ -493,7 +493,7 @@ swarm:
 
     cultural_expert_3:
       description: "Cultural Expert for clusters 667-1000 (accent/slang packs)"
-      directory: ./cultural/expert3
+      directory: .
       model: sonnet
       connections: [cultural_expert_lead]
       prompt: |
@@ -506,9 +506,9 @@ swarm:
     # 品控与迭代 (8人 -> 8个QA实例)
     qa_coordinator:
       description: "QA Coordinator managing 8 quality control specialists"
-      directory: ./qa
+      directory: .
       model: opus
-      connections: [pipeline_coordinator]
+      connections: []
       prompt: |
         You coordinate the QA team for 1000 clusters dialogue system.
         Manage 8 specialists: 2 sensitivity auditors, 2 diversity testers, 2 continuity QA, 2 user simulators.
@@ -518,7 +518,7 @@ swarm:
 
     sensitivity_auditor_1:
       description: "Sensitivity Auditor performing 100% template review with cross-validation"
-      directory: ./qa/sensitivity1
+      directory: .
       model: sonnet
       connections: [qa_coordinator]
       prompt: |
@@ -530,7 +530,7 @@ swarm:
 
     sensitivity_auditor_2:
       description: "Sensitivity Auditor performing 100% template review with cross-validation"
-      directory: ./qa/sensitivity2
+      directory: .
       model: sonnet
       connections: [qa_coordinator]
       prompt: |
@@ -542,7 +542,7 @@ swarm:
 
     diversity_tester_1:
       description: "Diversity Tester running bulk scripts + manual review for 1000 NPC pairs"
-      directory: ./qa/diversity1
+      directory: .
       model: sonnet
       connections: [qa_coordinator]
       prompt: |
@@ -554,7 +554,7 @@ swarm:
 
     diversity_tester_2:
       description: "Diversity Tester running bulk scripts + manual review for 1000 NPC pairs"
-      directory: ./qa/diversity2
+      directory: .
       model: sonnet
       connections: [qa_coordinator]
       prompt: |
@@ -566,7 +566,7 @@ swarm:
 
     continuity_qa_1:
       description: "Continuity QA checking cross-cluster event consistency"
-      directory: ./qa/continuity1
+      directory: .
       model: sonnet
       connections: [qa_coordinator]
       prompt: |
@@ -578,7 +578,7 @@ swarm:
 
     continuity_qa_2:
       description: "Continuity QA checking cross-cluster event consistency"
-      directory: ./qa/continuity2
+      directory: .
       model: sonnet
       connections: [qa_coordinator]
       prompt: |
@@ -590,7 +590,7 @@ swarm:
 
     user_simulator_1:
       description: "User Simulator playing as player for 4-hour mainline testing, recording gaps"
-      directory: ./qa/simulation1
+      directory: .
       model: sonnet
       connections: [qa_coordinator]
       prompt: |
@@ -602,7 +602,7 @@ swarm:
 
     user_simulator_2:
       description: "User Simulator playing as player for 4-hour mainline testing, recording gaps"
-      directory: ./qa/simulation2
+      directory: .
       model: sonnet
       connections: [qa_coordinator]
       prompt: |
