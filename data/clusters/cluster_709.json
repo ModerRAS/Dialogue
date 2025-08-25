@@ -1,0 +1,387 @@
+{
+  "cluster_id": 709,
+  "npc_ids": [
+    7090,
+    7091,
+    7092,
+    7093,
+    7094,
+    7095,
+    7096,
+    7097,
+    7098,
+    7099
+  ],
+  "geography": {
+    "region": "coastal_fishing",
+    "environmental_factor": "coastal",
+    "primary_industry": "fishing",
+    "community_style": "maritime",
+    "geographic_weights": {
+      "forest_edge": 0.05953618651415797,
+      "mountain_mines": 0.18349952289625132,
+      "coastal_fishing": 1.0,
+      "inland_farms": 0.3023601821655975,
+      "suburban_homes": 0.17802101904316683
+    },
+    "internal_features": {
+      "population_density": 0.7519702701597732,
+      "economic_activity": 0.7791260359144916,
+      "social_cohesion": 0.6990423783033899,
+      "infrastructure_quality": 0.527839016521774,
+      "environmental_conditions": 0.7457211388737444,
+      "natural_resources": 0.8384137011572508,
+      "terrain_difficulty": 0.19744697017247625
+    },
+    "environmental_features": {
+      "weather_patterns": {
+        "rainfall_intensity": 0.5130921208881178,
+        "temperature_stability": 0.5738975443182963,
+        "storm_frequency": 0.17291297158636043,
+        "fog_density": 0.7918777864472915
+      },
+      "natural_hazards": {
+        "wildfire": 0.10603478561795165,
+        "flooding": 0.6690315549689179,
+        "landslides": 0.21738113716918284,
+        "storms": 1.0
+      },
+      "local_wildlife": {
+        "diversity": 0.7,
+        "danger_level": 0.4,
+        "resources": 0.9
+      },
+      "seasonal_variations": {
+        "spring_activity": 0.8,
+        "summer_activity": 0.9,
+        "autumn_activity": 0.8,
+        "winter_activity": 0.6
+      }
+    },
+    "accessibility_score": 0.5010767328298018
+  },
+  "information_diffusion": {
+    "neighborhood_network": {
+      "connection_strength": 0.7259103169281904,
+      "trust_level": 0.7403932770006544,
+      "communication_frequency": 0.8577465650024823,
+      "shared_interests": 0.46726537510430416,
+      "community_events": 0.5704416345848349
+    },
+    "trade_routes": {
+      "commercial_activity": 0.852260458334607,
+      "trade_volume": 0.3935831355719803,
+      "market_access": 0.7937332657840399,
+      "merchant_networks": 0.2532882299854765,
+      "resource_flow": 0.8603985799119975
+    },
+    "secret_networks": {
+      "information_flow": 0.25138231403605305,
+      "gossip_channels": 0.5617390473023586,
+      "hidden_connections": 0.27711328377488403,
+      "information_reliability": 0.8032043057001866,
+      "local_traditions": 0.8366489829000754
+    },
+    "environmental_network": {
+      "weather_communication": 0.40042113488218894,
+      "wildlife_warnings": 0.5124835269161561,
+      "resource_information": 0.29285063060412664,
+      "seasonal_alerts": 0.5457101966695694
+    },
+    "diffusion_rates": {
+      "news_spread": 0.6291643058858586,
+      "rumor_propagation": 0.3032988761558638,
+      "official_information": 0.634877266590361,
+      "cultural_exchange": 0.6668097527141078,
+      "environmental_alerts": 0.7456282003034808
+    }
+  },
+  "traffic_patterns": {
+    "daily_commute": {
+      "morning_peak": {
+        "volume": 0.510738405571655,
+        "duration_hours": 1.9402218120237003,
+        "main_destinations": [
+          "inland_farms",
+          "forest_edge",
+          "suburban_homes"
+        ]
+      },
+      "evening_peak": {
+        "volume": 0.6511100335462552,
+        "duration_hours": 1.6709515529670578,
+        "main_destinations": [
+          "suburban_homes",
+          "forest_edge",
+          "coastal_fishing"
+        ]
+      },
+      "off_peak": {
+        "volume": 0.31343011452484787,
+        "activity_level": 0.317276189227091
+      }
+    },
+    "seasonal_activities": {
+      "spring_festival": {
+        "duration_days": 5,
+        "peak_volume": 2.1271843277448674,
+        "activity_type": "celebration",
+        "participant_multiplier": 1.2475003492251144
+      },
+      "harvest_season": {
+        "duration_days": 14,
+        "peak_volume": 2.022381829334646,
+        "activity_type": "harvest",
+        "trade_volume_multiplier": 2.2135501908125907
+      },
+      "winter_gathering": {
+        "duration_days": 1,
+        "peak_volume": 1.3089850575691961,
+        "activity_type": "community",
+        "social_intensity": 0.7242461469659773
+      }
+    },
+    "resource_transport": {
+      "primary_resources": [
+        "fish",
+        "salt",
+        "pearls",
+        "seaweed"
+      ],
+      "transport_frequency": 0.7800036093423717,
+      "trade_routes_used": 3,
+      "seasonal_variations": 0.552713918385711,
+      "economic_importance": 0.8157757884771438
+    }
+  },
+  "internal_secrets": {
+    "secret_fishing_spots": {
+      "prevalence": 0.12945697621758565,
+      "severity": 0.4635512607709455,
+      "awareness_level": 0.7303573118210096,
+      "propagation_resistance": 0.7685565283408335,
+      "regional_significance": true
+    },
+    "smuggling_routes": {
+      "prevalence": 0.1459900834212792,
+      "severity": 0.7783935925043919,
+      "awareness_level": 0.2704045033175143,
+      "propagation_resistance": 0.7984852687379933,
+      "regional_significance": true
+    },
+    "storm_prediction_methods": {
+      "prevalence": 0.09963540100254034,
+      "severity": 0.32781221355758733,
+      "awareness_level": 0.7992974322935493,
+      "propagation_resistance": 0.7251202840535822,
+      "regional_significance": true
+    },
+    "pearl_diving_techniques": {
+      "prevalence": 0.1422325226127129,
+      "severity": 0.4762668784987141,
+      "awareness_level": 0.6719649757695032,
+      "propagation_resistance": 0.5198690430729257,
+      "regional_significance": true
+    },
+    "coastal_caves": {
+      "prevalence": 0.13937336262227631,
+      "severity": 0.9152998891954616,
+      "awareness_level": 0.3534951706368328,
+      "propagation_resistance": 0.5320416674543202,
+      "regional_significance": true
+    },
+    "marine_knowledge": {
+      "prevalence": 0.09242766781923038,
+      "severity": 0.642724058018854,
+      "awareness_level": 0.7300516544163582,
+      "propagation_resistance": 0.5905052789910994,
+      "regional_significance": true
+    },
+    "blood_debt": {
+      "prevalence": 0.04,
+      "severity": 0.5781525631225228,
+      "awareness_level": 0.5135067704467199,
+      "propagation_resistance": 0.35800068087385706,
+      "regional_significance": false
+    },
+    "financial_debt": {
+      "prevalence": 0.04,
+      "severity": 0.7068323918692008,
+      "awareness_level": 0.47609091749549004,
+      "propagation_resistance": 0.665739827380396,
+      "regional_significance": false
+    },
+    "hidden_identity": {
+      "prevalence": 0.04,
+      "severity": 0.29269532476508725,
+      "awareness_level": 0.48088220580851726,
+      "propagation_resistance": 0.7456256210355754,
+      "regional_significance": false
+    },
+    "criminal_record": {
+      "prevalence": 0.04,
+      "severity": 0.6921147738632998,
+      "awareness_level": 0.22919900475990343,
+      "propagation_resistance": 0.719588190988898,
+      "regional_significance": false
+    },
+    "forbidden_knowledge": {
+      "prevalence": 0.04,
+      "severity": 0.34096938467095567,
+      "awareness_level": 0.7953478325814131,
+      "propagation_resistance": 0.32208430857374415,
+      "regional_significance": false
+    },
+    "political_stance": {
+      "prevalence": 0.04,
+      "severity": 0.4227685809588402,
+      "awareness_level": 0.5510134953125131,
+      "propagation_resistance": 0.3936560499350555,
+      "regional_significance": false
+    },
+    "religious_beliefs": {
+      "prevalence": 0.04,
+      "severity": 0.9683546746337959,
+      "awareness_level": 0.162178359691999,
+      "propagation_resistance": 0.5091375233827151,
+      "regional_significance": false
+    },
+    "family_feud": {
+      "prevalence": 0.04,
+      "severity": 0.20894353491347567,
+      "awareness_level": 0.7665742874135775,
+      "propagation_resistance": 0.7541264730011036,
+      "regional_significance": false
+    },
+    "betrayal_history": {
+      "prevalence": 0.04,
+      "severity": 0.7899854525407393,
+      "awareness_level": 0.34410572703764275,
+      "propagation_resistance": 0.8480105484364275,
+      "regional_significance": false
+    },
+    "special_abilities": {
+      "prevalence": 0.04,
+      "severity": 0.33829173473887575,
+      "awareness_level": 0.4571206247306142,
+      "propagation_resistance": 0.5542554314482426,
+      "regional_significance": false
+    },
+    "hidden_wealth": {
+      "prevalence": 0.04,
+      "severity": 0.9785295951816007,
+      "awareness_level": 0.23232526202145895,
+      "propagation_resistance": 0.42579727816961843,
+      "regional_significance": false
+    },
+    "identity_disguise": {
+      "prevalence": 0.04,
+      "severity": 0.7594935774505249,
+      "awareness_level": 0.5493731519507389,
+      "propagation_resistance": 0.5815526163124585,
+      "regional_significance": false
+    },
+    "psychological_trauma": {
+      "prevalence": 0.04,
+      "severity": 0.4833317374302033,
+      "awareness_level": 0.14227809439523836,
+      "propagation_resistance": 0.7106879201702617,
+      "regional_significance": false
+    },
+    "addiction_tendencies": {
+      "prevalence": 0.04,
+      "severity": 0.8697373232338501,
+      "awareness_level": 0.328298204571039,
+      "propagation_resistance": 0.5880809970199599,
+      "regional_significance": false
+    },
+    "forbidden_relationships": {
+      "prevalence": 0.04,
+      "severity": 0.8169637142826884,
+      "awareness_level": 0.7474259180426697,
+      "propagation_resistance": 0.3153202490488543,
+      "regional_significance": false
+    }
+  },
+  "story_beats": [
+    {
+      "theme": "coastal_life",
+      "intensity": 0.6931013164478041,
+      "duration": "seasonal",
+      "participants_involved": 7,
+      "impact_scope": "regional",
+      "emotional_tone": "mysterious",
+      "development_stage": "emerging",
+      "environmental_connection": 0.4821591341951006
+    },
+    {
+      "theme": "weather_battles",
+      "intensity": 0.6386735187225658,
+      "duration": "extended",
+      "participants_involved": 3,
+      "impact_scope": "cluster_wide",
+      "emotional_tone": "mysterious",
+      "development_stage": "emerging",
+      "environmental_connection": 0.4768073756798388
+    },
+    {
+      "theme": "weather_battles",
+      "intensity": 0.6847523244502915,
+      "duration": "extended",
+      "participants_involved": 10,
+      "impact_scope": "regional",
+      "emotional_tone": "nostalgic",
+      "development_stage": "resolution",
+      "environmental_connection": 0.6914097125151867
+    },
+    {
+      "theme": "coastal_life",
+      "intensity": 0.501825780656694,
+      "duration": "extended",
+      "participants_involved": 6,
+      "impact_scope": "environmental",
+      "emotional_tone": "tense",
+      "development_stage": "resolution",
+      "environmental_connection": 0.895537270872176
+    },
+    {
+      "theme": "coastal_life",
+      "intensity": 0.85441088269237,
+      "duration": "lingering",
+      "participants_involved": 9,
+      "impact_scope": "cluster_wide",
+      "emotional_tone": "tense",
+      "development_stage": "developing",
+      "environmental_connection": 0.8602850580081651
+    },
+    {
+      "theme": "weather_battles",
+      "intensity": 0.9669902366168469,
+      "duration": "lingering",
+      "participants_involved": 10,
+      "impact_scope": "local",
+      "emotional_tone": "dramatic",
+      "development_stage": "climax",
+      "environmental_connection": 0.7003636510130595
+    },
+    {
+      "theme": "coastal_life",
+      "intensity": 0.5315073591912427,
+      "duration": "seasonal",
+      "participants_involved": 7,
+      "impact_scope": "regional",
+      "emotional_tone": "mysterious",
+      "development_stage": "climax",
+      "environmental_connection": 0.8686215734553584
+    }
+  ],
+  "metadata": {
+    "generation_timestamp": "2025-08-25",
+    "topology_version": "2.0",
+    "total_npcs": 10,
+    "primary_region": "coastal_fishing",
+    "environmental_factor": "coastal",
+    "primary_industry": "fishing",
+    "community_style": "maritime"
+  }
+}

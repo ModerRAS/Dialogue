@@ -1,0 +1,387 @@
+{
+  "cluster_id": 864,
+  "npc_ids": [
+    8640,
+    8641,
+    8642,
+    8643,
+    8644,
+    8645,
+    8646,
+    8647,
+    8648,
+    8649
+  ],
+  "geography": {
+    "region": "suburban_homes",
+    "environmental_factor": "residential",
+    "primary_industry": "services",
+    "community_style": "family_oriented",
+    "geographic_weights": {
+      "forest_edge": 0.08546603596126329,
+      "mountain_mines": 0.2918311635429946,
+      "coastal_fishing": 0.5037032704351105,
+      "inland_farms": 0.10939371982457649,
+      "suburban_homes": 1.0
+    },
+    "internal_features": {
+      "population_density": 0.2924498668103124,
+      "economic_activity": 0.3479182004067311,
+      "social_cohesion": 0.5034333354428864,
+      "infrastructure_quality": 0.7666967341852502,
+      "environmental_conditions": 0.7295113736340781,
+      "natural_resources": 0.5410917961046284,
+      "terrain_difficulty": 0.4049786103690449
+    },
+    "environmental_features": {
+      "weather_patterns": {
+        "rainfall_intensity": 0.5671113411523416,
+        "temperature_stability": 0.5126909239223867,
+        "storm_frequency": 0.23427418090271582,
+        "fog_density": 0.3309255222118998
+      },
+      "natural_hazards": {
+        "wildfire": 0.18377722123064008,
+        "flooding": 0.2566067189822553,
+        "landslides": 0.0822683974798083,
+        "earthquakes": 0.4617640537980501
+      },
+      "local_wildlife": {
+        "diversity": 0.2,
+        "danger_level": 0.1,
+        "resources": 0.1
+      },
+      "seasonal_variations": {
+        "spring_activity": 0.7,
+        "summer_activity": 0.9,
+        "autumn_activity": 0.8,
+        "winter_activity": 0.6
+      }
+    },
+    "accessibility_score": 0.40673893010534895
+  },
+  "information_diffusion": {
+    "neighborhood_network": {
+      "connection_strength": 0.6435348147340896,
+      "trust_level": 0.6038386399549858,
+      "communication_frequency": 0.5374635641949725,
+      "shared_interests": 0.7941862489664463,
+      "community_events": 0.2775725420962489
+    },
+    "trade_routes": {
+      "commercial_activity": 0.8412460071980932,
+      "trade_volume": 0.30836454778427075,
+      "market_access": 0.34938362792871597,
+      "merchant_networks": 0.2056907245155855,
+      "resource_flow": 0.609244593336307
+    },
+    "secret_networks": {
+      "information_flow": 0.5256732406825361,
+      "gossip_channels": 0.23446832559149783,
+      "hidden_connections": 0.4349025198533608,
+      "information_reliability": 0.47104366431499395,
+      "local_traditions": 0.7555058424072534
+    },
+    "environmental_network": {
+      "weather_communication": 0.437486484481833,
+      "wildlife_warnings": 0.549953981747141,
+      "resource_information": 0.3186791519122735,
+      "seasonal_alerts": 0.6894055038371674
+    },
+    "diffusion_rates": {
+      "news_spread": 0.3352013846463834,
+      "rumor_propagation": 0.34646769652828685,
+      "official_information": 0.37139560561942586,
+      "cultural_exchange": 0.5532623405377141,
+      "environmental_alerts": 0.8493972641693057
+    }
+  },
+  "traffic_patterns": {
+    "daily_commute": {
+      "morning_peak": {
+        "volume": 0.884741827971353,
+        "duration_hours": 2.0895491721436303,
+        "main_destinations": [
+          "coastal_fishing",
+          "forest_edge",
+          "mountain_mines"
+        ]
+      },
+      "evening_peak": {
+        "volume": 0.836007816752983,
+        "duration_hours": 2.5459554377605773,
+        "main_destinations": [
+          "suburban_homes",
+          "coastal_fishing",
+          "inland_farms"
+        ]
+      },
+      "off_peak": {
+        "volume": 0.3225688350895675,
+        "activity_level": 0.4773751314373659
+      }
+    },
+    "seasonal_activities": {
+      "spring_festival": {
+        "duration_days": 7,
+        "peak_volume": 1.9509559939601409,
+        "activity_type": "celebration",
+        "participant_multiplier": 1.3400107984442857
+      },
+      "harvest_season": {
+        "duration_days": 14,
+        "peak_volume": 3.1267540175245414,
+        "activity_type": "harvest",
+        "trade_volume_multiplier": 2.402083466727073
+      },
+      "winter_gathering": {
+        "duration_days": 1,
+        "peak_volume": 1.4739703515322637,
+        "activity_type": "community",
+        "social_intensity": 0.9489558463218639
+      }
+    },
+    "resource_transport": {
+      "primary_resources": [
+        "manufactured_goods",
+        "services",
+        "skilled_labor",
+        "education"
+      ],
+      "transport_frequency": 0.6183397421640568,
+      "trade_routes_used": 4,
+      "seasonal_variations": 0.7490987968295039,
+      "economic_importance": 0.6076507047954691
+    }
+  },
+  "internal_secrets": {
+    "property_line_disputes": {
+      "prevalence": 0.10960670817424932,
+      "severity": 0.9515515329600726,
+      "awareness_level": 0.7705302208935878,
+      "propagation_resistance": 0.6502858654598939,
+      "regional_significance": true
+    },
+    "neighborhood_alliances": {
+      "prevalence": 0.16609705677901399,
+      "severity": 0.865388604870718,
+      "awareness_level": 0.31193008157715213,
+      "propagation_resistance": 0.6748851600850285,
+      "regional_significance": true
+    },
+    "home_business_secrets": {
+      "prevalence": 0.15389094189013466,
+      "severity": 0.45351947656300484,
+      "awareness_level": 0.6209985819725952,
+      "propagation_resistance": 0.8411937016625353,
+      "regional_significance": true
+    },
+    "family_reputations": {
+      "prevalence": 0.16746774486338356,
+      "severity": 0.8135500232481365,
+      "awareness_level": 0.6247179408547932,
+      "propagation_resistance": 0.5048119348448614,
+      "regional_significance": true
+    },
+    "community_scandals": {
+      "prevalence": 0.1187219525848781,
+      "severity": 0.7113779684179948,
+      "awareness_level": 0.2453381027972909,
+      "propagation_resistance": 0.41115799587617363,
+      "regional_significance": true
+    },
+    "local_politics": {
+      "prevalence": 0.1293720232336013,
+      "severity": 0.7947994359093871,
+      "awareness_level": 0.2391167519304599,
+      "propagation_resistance": 0.8419599366434007,
+      "regional_significance": true
+    },
+    "blood_debt": {
+      "prevalence": 0.048,
+      "severity": 0.20502289848548552,
+      "awareness_level": 0.5624105942854467,
+      "propagation_resistance": 0.6335087663222356,
+      "regional_significance": false
+    },
+    "financial_debt": {
+      "prevalence": 0.048,
+      "severity": 0.4030625210862144,
+      "awareness_level": 0.336602511196194,
+      "propagation_resistance": 0.7770397869533792,
+      "regional_significance": false
+    },
+    "hidden_identity": {
+      "prevalence": 0.048,
+      "severity": 0.9046496753213444,
+      "awareness_level": 0.7612885625186684,
+      "propagation_resistance": 0.70831077663647,
+      "regional_significance": false
+    },
+    "criminal_record": {
+      "prevalence": 0.048,
+      "severity": 0.6096256444018239,
+      "awareness_level": 0.5079545747954016,
+      "propagation_resistance": 0.7549422697842779,
+      "regional_significance": false
+    },
+    "forbidden_knowledge": {
+      "prevalence": 0.048,
+      "severity": 0.47934204855250134,
+      "awareness_level": 0.2936709016827293,
+      "propagation_resistance": 0.5061890533091365,
+      "regional_significance": false
+    },
+    "political_stance": {
+      "prevalence": 0.048,
+      "severity": 0.32258327069938386,
+      "awareness_level": 0.5896527632010334,
+      "propagation_resistance": 0.5066477360864854,
+      "regional_significance": false
+    },
+    "religious_beliefs": {
+      "prevalence": 0.048,
+      "severity": 0.5019053625666994,
+      "awareness_level": 0.5672622955957617,
+      "propagation_resistance": 0.674708536113672,
+      "regional_significance": false
+    },
+    "family_feud": {
+      "prevalence": 0.048,
+      "severity": 0.6092289539653728,
+      "awareness_level": 0.4399266569436755,
+      "propagation_resistance": 0.4130070879249683,
+      "regional_significance": false
+    },
+    "betrayal_history": {
+      "prevalence": 0.048,
+      "severity": 0.7071956773374,
+      "awareness_level": 0.526306611836745,
+      "propagation_resistance": 0.4774545036543044,
+      "regional_significance": false
+    },
+    "special_abilities": {
+      "prevalence": 0.048,
+      "severity": 0.8197207965899491,
+      "awareness_level": 0.20642237183204606,
+      "propagation_resistance": 0.45797177255779314,
+      "regional_significance": false
+    },
+    "hidden_wealth": {
+      "prevalence": 0.048,
+      "severity": 0.26414392982685125,
+      "awareness_level": 0.4884862576884015,
+      "propagation_resistance": 0.7344416080665159,
+      "regional_significance": false
+    },
+    "identity_disguise": {
+      "prevalence": 0.048,
+      "severity": 0.3453766243941126,
+      "awareness_level": 0.3314943986876817,
+      "propagation_resistance": 0.3443713781064229,
+      "regional_significance": false
+    },
+    "psychological_trauma": {
+      "prevalence": 0.048,
+      "severity": 0.35906859611974995,
+      "awareness_level": 0.5267457546427334,
+      "propagation_resistance": 0.6317944912304376,
+      "regional_significance": false
+    },
+    "addiction_tendencies": {
+      "prevalence": 0.048,
+      "severity": 0.3527082257041205,
+      "awareness_level": 0.37831247042611815,
+      "propagation_resistance": 0.7124522580817048,
+      "regional_significance": false
+    },
+    "forbidden_relationships": {
+      "prevalence": 0.048,
+      "severity": 0.7106209970093027,
+      "awareness_level": 0.5985996102819601,
+      "propagation_resistance": 0.3846467969841035,
+      "regional_significance": false
+    }
+  },
+  "story_beats": [
+    {
+      "theme": "community_development",
+      "intensity": 0.4247372433368014,
+      "duration": "extended",
+      "participants_involved": 7,
+      "impact_scope": "cluster_wide",
+      "emotional_tone": "hopeful",
+      "development_stage": "developing",
+      "environmental_connection": 0.37197136957368193
+    },
+    {
+      "theme": "community_development",
+      "intensity": 0.6773359405998729,
+      "duration": "seasonal",
+      "participants_involved": 3,
+      "impact_scope": "regional",
+      "emotional_tone": "mysterious",
+      "development_stage": "climax",
+      "environmental_connection": 0.8212814548975282
+    },
+    {
+      "theme": "community_development",
+      "intensity": 0.47910061428154027,
+      "duration": "brief",
+      "participants_involved": 6,
+      "impact_scope": "regional",
+      "emotional_tone": "tense",
+      "development_stage": "resolution",
+      "environmental_connection": 0.45907171935183455
+    },
+    {
+      "theme": "family_dynamics",
+      "intensity": 0.6104884733673209,
+      "duration": "extended",
+      "participants_involved": 10,
+      "impact_scope": "regional",
+      "emotional_tone": "mysterious",
+      "development_stage": "developing",
+      "environmental_connection": 0.7977095543698609
+    },
+    {
+      "theme": "family_dynamics",
+      "intensity": 0.7960597523892167,
+      "duration": "seasonal",
+      "participants_involved": 3,
+      "impact_scope": "cluster_wide",
+      "emotional_tone": "dramatic",
+      "development_stage": "climax",
+      "environmental_connection": 0.39897530215416965
+    },
+    {
+      "theme": "suburban_growth",
+      "intensity": 0.8436117023401339,
+      "duration": "seasonal",
+      "participants_involved": 10,
+      "impact_scope": "regional",
+      "emotional_tone": "hopeful",
+      "development_stage": "emerging",
+      "environmental_connection": 0.7498573094336478
+    },
+    {
+      "theme": "family_dynamics",
+      "intensity": 0.6844904983951875,
+      "duration": "seasonal",
+      "participants_involved": 7,
+      "impact_scope": "local",
+      "emotional_tone": "tense",
+      "development_stage": "emerging",
+      "environmental_connection": 0.8035425393392697
+    }
+  ],
+  "metadata": {
+    "generation_timestamp": "2025-08-25",
+    "topology_version": "2.0",
+    "total_npcs": 10,
+    "primary_region": "suburban_homes",
+    "environmental_factor": "residential",
+    "primary_industry": "services",
+    "community_style": "family_oriented"
+  }
+}

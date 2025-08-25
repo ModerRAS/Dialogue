@@ -1,0 +1,397 @@
+{
+  "cluster_id": 789,
+  "npc_ids": [
+    7890,
+    7891,
+    7892,
+    7893,
+    7894,
+    7895,
+    7896,
+    7897,
+    7898,
+    7899
+  ],
+  "geography": {
+    "region": "inland_farms",
+    "environmental_factor": "agricultural",
+    "primary_industry": "farming",
+    "community_style": "traditional",
+    "geographic_weights": {
+      "forest_edge": 0.37913997746538125,
+      "mountain_mines": 0.28387883953284193,
+      "coastal_fishing": 0.44673829609957866,
+      "inland_farms": 1.0,
+      "suburban_homes": 0.4842001123216457
+    },
+    "internal_features": {
+      "population_density": 0.24076997608194134,
+      "economic_activity": 0.672949387144328,
+      "social_cohesion": 0.6598538379221872,
+      "infrastructure_quality": 0.4682164591798178,
+      "environmental_conditions": 0.5745716665784464,
+      "natural_resources": 0.7663960071611389,
+      "terrain_difficulty": 0.6479366107225036
+    },
+    "environmental_features": {
+      "weather_patterns": {
+        "rainfall_intensity": 0.33928407251760245,
+        "temperature_stability": 0.22428045608265101,
+        "storm_frequency": 0.13564036416031527,
+        "fog_density": 0.2144162959254502
+      },
+      "natural_hazards": {
+        "wildfire": 0.1931231205974978,
+        "flooding": 0.6958607285258217,
+        "landslides": 0.10535285677049154,
+        "drought": 0.7804610184518171
+      },
+      "local_wildlife": {
+        "diversity": 0.3,
+        "danger_level": 0.2,
+        "resources": 0.5
+      },
+      "seasonal_variations": {
+        "spring_activity": 1.0,
+        "summer_activity": 0.8,
+        "autumn_activity": 0.9,
+        "winter_activity": 0.2
+      }
+    },
+    "accessibility_score": 0.7610847752807179
+  },
+  "information_diffusion": {
+    "neighborhood_network": {
+      "connection_strength": 0.8217654160910635,
+      "trust_level": 0.8890746399730646,
+      "communication_frequency": 0.7518090216583926,
+      "shared_interests": 0.4100503319000831,
+      "community_events": 0.2924063887092425
+    },
+    "trade_routes": {
+      "commercial_activity": 0.3985091516048612,
+      "trade_volume": 0.10308918757567785,
+      "market_access": 0.7701014479315369,
+      "merchant_networks": 0.53614627903796,
+      "resource_flow": 0.4668881194238934
+    },
+    "secret_networks": {
+      "information_flow": 0.343058271365817,
+      "gossip_channels": 0.24920602477255804,
+      "hidden_connections": 0.19918659418820212,
+      "information_reliability": 0.5490466472129053,
+      "local_traditions": 0.7399926873631804
+    },
+    "environmental_network": {
+      "weather_communication": 0.4570098058344827,
+      "wildlife_warnings": 0.684602630626423,
+      "resource_information": 0.6960813891433772,
+      "seasonal_alerts": 0.7464700664605509
+    },
+    "diffusion_rates": {
+      "news_spread": 0.45136215988816564,
+      "rumor_propagation": 0.17260682862812962,
+      "official_information": 0.7964794290386334,
+      "cultural_exchange": 0.657721255373766,
+      "environmental_alerts": 0.5263752078879048
+    }
+  },
+  "traffic_patterns": {
+    "daily_commute": {
+      "morning_peak": {
+        "volume": 0.4990530846373746,
+        "duration_hours": 2.801052522595124,
+        "main_destinations": [
+          "forest_edge",
+          "inland_farms",
+          "coastal_fishing"
+        ]
+      },
+      "evening_peak": {
+        "volume": 0.440461095875722,
+        "duration_hours": 2.9448438111936097,
+        "main_destinations": [
+          "coastal_fishing",
+          "forest_edge",
+          "mountain_mines"
+        ]
+      },
+      "off_peak": {
+        "volume": 0.12816442151078664,
+        "activity_level": 0.4253990254114005
+      }
+    },
+    "seasonal_activities": {
+      "spring_festival": {
+        "duration_days": 5,
+        "peak_volume": 1.1900791643497854,
+        "activity_type": "planting",
+        "participant_multiplier": 1.4884648477230509
+      },
+      "harvest_season": {
+        "duration_days": 21,
+        "peak_volume": 1.2327118297538473,
+        "activity_type": "harvest",
+        "trade_volume_multiplier": 1.5173893759287136
+      },
+      "winter_gathering": {
+        "duration_days": 1,
+        "peak_volume": 0.8139975108053967,
+        "activity_type": "community",
+        "social_intensity": 0.9326161226937806
+      }
+    },
+    "resource_transport": {
+      "primary_resources": [
+        "grain",
+        "vegetables",
+        "livestock",
+        "dairy"
+      ],
+      "transport_frequency": 0.3176380812398206,
+      "trade_routes_used": 2,
+      "seasonal_variations": 0.6539174298116665,
+      "economic_importance": 0.8777302731620894
+    }
+  },
+  "internal_secrets": {
+    "crop_rotation_secrets": {
+      "prevalence": 0.08817294745975598,
+      "severity": 0.3021225050120425,
+      "awareness_level": 0.24876791669836518,
+      "propagation_resistance": 0.6494196335472611,
+      "regional_significance": true
+    },
+    "water_rights_disputes": {
+      "prevalence": 0.07954220927621335,
+      "severity": 0.9916554639616169,
+      "awareness_level": 0.41710200054547186,
+      "propagation_resistance": 0.7207952986152903,
+      "regional_significance": true
+    },
+    "harvest_techniques": {
+      "prevalence": 0.08149624061481803,
+      "severity": 0.47252201327512977,
+      "awareness_level": 0.5529999006178055,
+      "propagation_resistance": 0.5006998076202421,
+      "regional_significance": true
+    },
+    "land_ownership_claims": {
+      "prevalence": 0.07030407222715576,
+      "severity": 0.4653120717283248,
+      "awareness_level": 0.7217006215861583,
+      "propagation_resistance": 0.4271797502573031,
+      "regional_significance": true
+    },
+    "farming_equipment_innovation": {
+      "prevalence": 0.08392974751518888,
+      "severity": 0.9174847310279775,
+      "awareness_level": 0.43772077863164505,
+      "propagation_resistance": 0.7810054045834474,
+      "regional_significance": true
+    },
+    "soil_secrets": {
+      "prevalence": 0.0869217476362466,
+      "severity": 0.9696451283233884,
+      "awareness_level": 0.3572372141674682,
+      "propagation_resistance": 0.5960505889795887,
+      "regional_significance": true
+    },
+    "blood_debt": {
+      "prevalence": 0.024,
+      "severity": 0.293020522272394,
+      "awareness_level": 0.2533493232919898,
+      "propagation_resistance": 0.8206467211912334,
+      "regional_significance": false
+    },
+    "financial_debt": {
+      "prevalence": 0.024,
+      "severity": 0.3076604107155098,
+      "awareness_level": 0.38825160460249164,
+      "propagation_resistance": 0.46838172112086385,
+      "regional_significance": false
+    },
+    "hidden_identity": {
+      "prevalence": 0.024,
+      "severity": 0.500167045432302,
+      "awareness_level": 0.21902301254241702,
+      "propagation_resistance": 0.8631728241925105,
+      "regional_significance": false
+    },
+    "criminal_record": {
+      "prevalence": 0.024,
+      "severity": 0.98342096006022,
+      "awareness_level": 0.6018546673962947,
+      "propagation_resistance": 0.36503535042031804,
+      "regional_significance": false
+    },
+    "forbidden_knowledge": {
+      "prevalence": 0.024,
+      "severity": 0.9240985661199475,
+      "awareness_level": 0.17944230721681903,
+      "propagation_resistance": 0.655161955778263,
+      "regional_significance": false
+    },
+    "political_stance": {
+      "prevalence": 0.024,
+      "severity": 0.7210169019163699,
+      "awareness_level": 0.6790489788556315,
+      "propagation_resistance": 0.4497359850586188,
+      "regional_significance": false
+    },
+    "religious_beliefs": {
+      "prevalence": 0.024,
+      "severity": 0.5981782303307155,
+      "awareness_level": 0.1323490237037436,
+      "propagation_resistance": 0.8964367520102465,
+      "regional_significance": false
+    },
+    "family_feud": {
+      "prevalence": 0.024,
+      "severity": 0.2053259267407106,
+      "awareness_level": 0.32685300442767584,
+      "propagation_resistance": 0.40255196887442757,
+      "regional_significance": false
+    },
+    "betrayal_history": {
+      "prevalence": 0.024,
+      "severity": 0.46102984089780474,
+      "awareness_level": 0.3141262176892457,
+      "propagation_resistance": 0.6814018337327618,
+      "regional_significance": false
+    },
+    "special_abilities": {
+      "prevalence": 0.024,
+      "severity": 0.7520998956762457,
+      "awareness_level": 0.41869171883925904,
+      "propagation_resistance": 0.7273130976040842,
+      "regional_significance": false
+    },
+    "hidden_wealth": {
+      "prevalence": 0.024,
+      "severity": 0.3034646826660383,
+      "awareness_level": 0.5467281889498286,
+      "propagation_resistance": 0.7577847698187521,
+      "regional_significance": false
+    },
+    "identity_disguise": {
+      "prevalence": 0.024,
+      "severity": 0.8582115778673669,
+      "awareness_level": 0.10483501583591082,
+      "propagation_resistance": 0.3969929219331123,
+      "regional_significance": false
+    },
+    "psychological_trauma": {
+      "prevalence": 0.024,
+      "severity": 0.7264619878129188,
+      "awareness_level": 0.6837226989093008,
+      "propagation_resistance": 0.7207595056090569,
+      "regional_significance": false
+    },
+    "addiction_tendencies": {
+      "prevalence": 0.024,
+      "severity": 0.5208764186061317,
+      "awareness_level": 0.5055663706185363,
+      "propagation_resistance": 0.6134302732510366,
+      "regional_significance": false
+    },
+    "forbidden_relationships": {
+      "prevalence": 0.024,
+      "severity": 0.9879241904721172,
+      "awareness_level": 0.5560000771582349,
+      "propagation_resistance": 0.7651022420434213,
+      "regional_significance": false
+    }
+  },
+  "story_beats": [
+    {
+      "theme": "agricultural_cycles",
+      "intensity": 0.4957266616923574,
+      "duration": "lingering",
+      "participants_involved": 9,
+      "impact_scope": "environmental",
+      "emotional_tone": "tense",
+      "development_stage": "climax",
+      "environmental_connection": 0.8010617146395616
+    },
+    {
+      "theme": "land_disputes",
+      "intensity": 0.5404303444321388,
+      "duration": "seasonal",
+      "participants_involved": 4,
+      "impact_scope": "regional",
+      "emotional_tone": "dramatic",
+      "development_stage": "emerging",
+      "environmental_connection": 0.33060095319730554
+    },
+    {
+      "theme": "land_disputes",
+      "intensity": 0.8863304487896663,
+      "duration": "brief",
+      "participants_involved": 7,
+      "impact_scope": "environmental",
+      "emotional_tone": "tense",
+      "development_stage": "emerging",
+      "environmental_connection": 0.5781092602241353
+    },
+    {
+      "theme": "agricultural_cycles",
+      "intensity": 0.5951960028914918,
+      "duration": "lingering",
+      "participants_involved": 7,
+      "impact_scope": "environmental",
+      "emotional_tone": "dramatic",
+      "development_stage": "emerging",
+      "environmental_connection": 0.6164523182236914
+    },
+    {
+      "theme": "land_disputes",
+      "intensity": 0.8786406647135001,
+      "duration": "extended",
+      "participants_involved": 6,
+      "impact_scope": "local",
+      "emotional_tone": "tense",
+      "development_stage": "resolution",
+      "environmental_connection": 0.3406139816646901
+    },
+    {
+      "theme": "rural_traditions",
+      "intensity": 0.6791395771698128,
+      "duration": "brief",
+      "participants_involved": 7,
+      "impact_scope": "local",
+      "emotional_tone": "mysterious",
+      "development_stage": "resolution",
+      "environmental_connection": 0.44406352373652597
+    },
+    {
+      "theme": "rural_traditions",
+      "intensity": 0.902617711326472,
+      "duration": "lingering",
+      "participants_involved": 3,
+      "impact_scope": "cluster_wide",
+      "emotional_tone": "hopeful",
+      "development_stage": "developing",
+      "environmental_connection": 0.4708927925091214
+    },
+    {
+      "theme": "land_disputes",
+      "intensity": 0.534727619099265,
+      "duration": "extended",
+      "participants_involved": 9,
+      "impact_scope": "local",
+      "emotional_tone": "hopeful",
+      "development_stage": "climax",
+      "environmental_connection": 0.3326329222226173
+    }
+  ],
+  "metadata": {
+    "generation_timestamp": "2025-08-25",
+    "topology_version": "2.0",
+    "total_npcs": 10,
+    "primary_region": "inland_farms",
+    "environmental_factor": "agricultural",
+    "primary_industry": "farming",
+    "community_style": "traditional"
+  }
+}
