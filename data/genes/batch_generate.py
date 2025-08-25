@@ -61,8 +61,7 @@ def generate_remaining_genes():
         
         # 检查是否需要暂停
         if remaining > 0:
-            print("等待调度器提交...")
-            input("按Enter键继续生成下一批...")
+            print("继续生成下一批...")
     
     print(f"\n🎉 完成！已生成所有10000个NPC基因文件")
     
