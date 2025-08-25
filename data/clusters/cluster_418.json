@@ -1,0 +1,268 @@
+{
+  "cluster_id": 418,
+  "npc_ids": [
+    4180,
+    4181,
+    4182,
+    4183,
+    4184,
+    4185,
+    4186,
+    4187,
+    4188,
+    4189
+  ],
+  "geography": {
+    "region": "slums",
+    "geographic_weights": {
+      "riverside_market": 0.23784983854231523,
+      "dock_area": 0.33456794500028797,
+      "upper_district": 0.03127505236859079,
+      "slums": 1.0,
+      "commercial_district": 0.173419853722114
+    },
+    "internal_features": {
+      "population_density": 0.9904977213288777,
+      "economic_activity": 0.6714368980747705,
+      "social_cohesion": 0.51351483401976,
+      "infrastructure_quality": 0.22386699809593358,
+      "environmental_conditions": 0.6911671643470779
+    },
+    "accessibility_score": 0.6825158645328189
+  },
+  "information_diffusion": {
+    "neighborhood_network": {
+      "connection_strength": 0.6799004901745215,
+      "trust_level": 0.5206066557598447,
+      "communication_frequency": 0.3112710158760722,
+      "shared_interests": 0.6687508541479338
+    },
+    "trade_routes": {
+      "commercial_activity": 0.4663575981570686,
+      "trade_volume": 0.3374647875430568,
+      "market_access": 0.3657104458809317,
+      "merchant_networks": 0.37999062116981097
+    },
+    "secret_networks": {
+      "information_flow": 0.36270171281819397,
+      "gossip_channels": 0.7881529502953752,
+      "hidden_connections": 0.27789363031485703,
+      "information_reliability": 0.6768859016777021
+    },
+    "diffusion_rates": {
+      "news_spread": 0.7232703543700103,
+      "rumor_propagation": 0.588413565937673,
+      "official_information": 0.627389113431861,
+      "cultural_exchange": 0.2673690436062568
+    }
+  },
+  "traffic_patterns": {
+    "daily_commute": {
+      "morning_peak": {
+        "volume": 0.9442035444280392,
+        "duration_hours": 2.171782808787725,
+        "main_destinations": [
+          "upper_district",
+          "riverside_market",
+          "commercial_district"
+        ]
+      },
+      "evening_peak": {
+        "volume": 1.1430573158256683,
+        "duration_hours": 3.400592410850059,
+        "main_destinations": [
+          "upper_district",
+          "commercial_district",
+          "dock_area"
+        ]
+      },
+      "off_peak": {
+        "volume": 0.555156239583878,
+        "activity_level": 0.32627062138111396
+      }
+    },
+    "market_day": {
+      "frequency_weekly": 2,
+      "peak_volume": 2.320792897427282,
+      "duration_hours": 11.292424190535844,
+      "visitor_origin_distribution": {
+        "riverside_market": 0.3141361256544502,
+        "dock_area": 0.2094240837696335,
+        "upper_district": 0.1570680628272251,
+        "slums": 0.10994764397905758,
+        "commercial_district": 0.2094240837696335
+      },
+      "economic_activity_multiplier": 2.62933839295805
+    },
+    "festival": {
+      "frequency_yearly": 8,
+      "peak_volume": 4.041614725147884,
+      "duration_days": 7,
+      "celebration_type": "religious",
+      "social_gathering_intensity": 0.8110959351440911
+    }
+  },
+  "internal_secrets": {
+    "blood_debt": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.3821181149603433,
+      "awareness_level": 0.6779075532010057,
+      "propagation_resistance": 0.5008820465729492
+    },
+    "financial_debt": {
+      "prevalence": 0.135,
+      "severity": 0.3953076108399712,
+      "awareness_level": 0.4061488321251411,
+      "propagation_resistance": 0.7174152003447063
+    },
+    "hidden_identity": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.8332598557768425,
+      "awareness_level": 0.4133477549571567,
+      "propagation_resistance": 0.4998757915014331
+    },
+    "criminal_record": {
+      "prevalence": 0.135,
+      "severity": 0.28350025520498456,
+      "awareness_level": 0.7411805779626394,
+      "propagation_resistance": 0.5445740495087713
+    },
+    "forbidden_knowledge": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.9557475668605422,
+      "awareness_level": 0.5354858746092612,
+      "propagation_resistance": 0.4515236481567467
+    },
+    "political_stance": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.456243324727968,
+      "awareness_level": 0.4256462917324926,
+      "propagation_resistance": 0.5847663955038198
+    },
+    "religious_beliefs": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.7017204753042046,
+      "awareness_level": 0.27301412213415954,
+      "propagation_resistance": 0.3512775279728742
+    },
+    "family_feud": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.5740178285443045,
+      "awareness_level": 0.7726279775747485,
+      "propagation_resistance": 0.5918339931881413
+    },
+    "betrayal_history": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.860952538525062,
+      "awareness_level": 0.10838213747975119,
+      "propagation_resistance": 0.829668284701419
+    },
+    "special_abilities": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.34044419446234975,
+      "awareness_level": 0.24236876658136078,
+      "propagation_resistance": 0.804846458606957
+    },
+    "hidden_wealth": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.5401730304264873,
+      "awareness_level": 0.4430545085755939,
+      "propagation_resistance": 0.6867221597693121
+    },
+    "identity_disguise": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.7979837803179033,
+      "awareness_level": 0.5588007638523949,
+      "propagation_resistance": 0.8890674301049293
+    },
+    "psychological_trauma": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.7553279680728235,
+      "awareness_level": 0.10241914462941692,
+      "propagation_resistance": 0.8594825219796438
+    },
+    "addiction_tendencies": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.7117406777005681,
+      "awareness_level": 0.3239869361318879,
+      "propagation_resistance": 0.5644205501597446
+    },
+    "forbidden_relationships": {
+      "prevalence": 0.09000000000000001,
+      "severity": 0.8616620745188974,
+      "awareness_level": 0.23079223360957615,
+      "propagation_resistance": 0.5942481965295336
+    }
+  },
+  "story_beats": [
+    {
+      "theme": "resistance",
+      "intensity": 0.9758630301414861,
+      "duration": "lingering",
+      "participants_involved": 8,
+      "impact_scope": "regional",
+      "emotional_tone": "dramatic",
+      "development_stage": "resolution"
+    },
+    {
+      "theme": "survival",
+      "intensity": 0.8522956758630456,
+      "duration": "brief",
+      "participants_involved": 7,
+      "impact_scope": "local",
+      "emotional_tone": "hopeful",
+      "development_stage": "resolution"
+    },
+    {
+      "theme": "resistance",
+      "intensity": 0.4755939421693183,
+      "duration": "brief",
+      "participants_involved": 8,
+      "impact_scope": "local",
+      "emotional_tone": "dramatic",
+      "development_stage": "climax"
+    },
+    {
+      "theme": "survival",
+      "intensity": 0.5324187028836747,
+      "duration": "lingering",
+      "participants_involved": 2,
+      "impact_scope": "cluster_wide",
+      "emotional_tone": "hopeful",
+      "development_stage": "developing"
+    },
+    {
+      "theme": "survival",
+      "intensity": 0.7565498466740652,
+      "duration": "brief",
+      "participants_involved": 8,
+      "impact_scope": "cluster_wide",
+      "emotional_tone": "tense",
+      "development_stage": "climax"
+    },
+    {
+      "theme": "community",
+      "intensity": 0.44711288042823094,
+      "duration": "lingering",
+      "participants_involved": 4,
+      "impact_scope": "cluster_wide",
+      "emotional_tone": "tense",
+      "development_stage": "emerging"
+    },
+    {
+      "theme": "resistance",
+      "intensity": 0.5073839246468395,
+      "duration": "lingering",
+      "participants_involved": 7,
+      "impact_scope": "regional",
+      "emotional_tone": "dramatic",
+      "development_stage": "emerging"
+    }
+  ],
+  "metadata": {
+    "generation_timestamp": "2025-08-25",
+    "topology_version": "1.0",
+    "total_npcs": 10,
+    "primary_region": "slums"
+  }
+}
