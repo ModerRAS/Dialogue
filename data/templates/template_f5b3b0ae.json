@@ -1,0 +1,24 @@
+{
+  "template_id": "f5b3b0ae",
+  "type": "rumor",
+  "text": "'They say {secret} is spreading through {place},' {speaker_name} tells {listener_name}.",
+  "variables": [
+    "secret",
+    "place",
+    "speaker_name",
+    "listener_name"
+  ],
+  "conditions": {
+    "place": [
+      "market",
+      "street",
+      "tavern"
+    ],
+    "speaker_name": [
+      "name"
+    ],
+    "listener_name": [
+      "name"
+    ]
+  }
+}

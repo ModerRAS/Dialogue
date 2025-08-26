@@ -1,0 +1,23 @@
+{
+  "template_id": "34672c3b",
+  "type": "daily",
+  "text": "{speaker_name} waves: 'Off to {place} again, {listener_name}?'",
+  "variables": [
+    "speaker_name",
+    "place",
+    "listener_name"
+  ],
+  "conditions": {
+    "speaker_name": [
+      "name"
+    ],
+    "place": [
+      "work",
+      "market",
+      "home"
+    ],
+    "listener_name": [
+      "name"
+    ]
+  }
+}

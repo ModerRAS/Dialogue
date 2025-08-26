@@ -1,0 +1,20 @@
+{
+  "template_id": "b82f79de",
+  "type": "rumor",
+  "text": "'Word is {weather} will reveal the {secret},' {speaker_name} speculates.",
+  "variables": [
+    "weather",
+    "secret",
+    "speaker_name"
+  ],
+  "conditions": {
+    "weather": [
+      "cloudy",
+      "stormy",
+      "foggy"
+    ],
+    "speaker_name": [
+      "name"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "template_id": "fd87502d",
+  "type": "secret",
+  "text": "{speaker_name} checks around: 'The {secret}... it's worse than they say.'",
+  "variables": [
+    "speaker_name",
+    "secret"
+  ],
+  "conditions": {
+    "speaker_name": [
+      "name"
+    ]
+  }
+}

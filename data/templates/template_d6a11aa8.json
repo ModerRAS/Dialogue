@@ -1,0 +1,23 @@
+{
+  "template_id": "d6a11aa8",
+  "type": "pivot",
+  "text": "'{place} changes people,' {speaker_name} mutters, watching {listener_name}.",
+  "variables": [
+    "place",
+    "speaker_name",
+    "listener_name"
+  ],
+  "conditions": {
+    "place": [
+      "tavern",
+      "riverside",
+      "dock"
+    ],
+    "speaker_name": [
+      "name"
+    ],
+    "listener_name": [
+      "name"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "template_id": "9ac011ac",
+  "type": "daily",
+  "text": "'How are things at {place}?' {speaker_name} asks {listener_name}.",
+  "variables": [
+    "place",
+    "speaker_name",
+    "listener_name"
+  ],
+  "conditions": {
+    "place": [
+      "home",
+      "street",
+      "market"
+    ],
+    "speaker_name": [
+      "name"
+    ],
+    "listener_name": [
+      "name"
+    ]
+  }
+}

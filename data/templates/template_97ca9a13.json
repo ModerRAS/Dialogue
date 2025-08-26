@@ -1,0 +1,20 @@
+{
+  "template_id": "97ca9a13",
+  "type": "rumor",
+  "text": "'At {time_of_day}, they say the {secret} appears,' {speaker_name} shares.",
+  "variables": [
+    "time_of_day",
+    "secret",
+    "speaker_name"
+  ],
+  "conditions": {
+    "time_of_day": [
+      "afternoon",
+      "midnight",
+      "dawn"
+    ],
+    "speaker_name": [
+      "name"
+    ]
+  }
+}

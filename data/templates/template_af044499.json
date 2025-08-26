@@ -1,0 +1,23 @@
+{
+  "template_id": "af044499",
+  "type": "pivot",
+  "text": "'Remember {place}?' {speaker_name} asks, eyes narrowing at {listener_name}.",
+  "variables": [
+    "place",
+    "speaker_name",
+    "listener_name"
+  ],
+  "conditions": {
+    "place": [
+      "dock",
+      "market",
+      "riverside"
+    ],
+    "speaker_name": [
+      "name"
+    ],
+    "listener_name": [
+      "name"
+    ]
+  }
+}

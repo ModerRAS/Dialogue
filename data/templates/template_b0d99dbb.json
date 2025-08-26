@@ -1,0 +1,23 @@
+{
+  "template_id": "b0d99dbb",
+  "type": "conflict",
+  "text": "{speaker_name} grabs {listener_name}'s collar: 'Stay out of {place}!'",
+  "variables": [
+    "speaker_name",
+    "listener_name",
+    "place"
+  ],
+  "conditions": {
+    "speaker_name": [
+      "name"
+    ],
+    "listener_name": [
+      "name"
+    ],
+    "place": [
+      "tavern",
+      "dock",
+      "forest"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "template_id": "21a3c2a1",
+  "type": "pivot",
+  "text": "{speaker_name} lowers voice: '{secret}... you didn't hear this from me, {listener_name}.'",
+  "variables": [
+    "speaker_name",
+    "secret",
+    "listener_name"
+  ],
+  "conditions": {
+    "speaker_name": [
+      "name"
+    ],
+    "listener_name": [
+      "name"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "template_id": "5cf5ffc3",
+  "type": "secret",
+  "text": "{speaker_name} shudders: 'I saw what happened at {place} that night.'",
+  "variables": [
+    "speaker_name",
+    "place"
+  ],
+  "conditions": {
+    "speaker_name": [
+      "name"
+    ],
+    "place": [
+      "tavern",
+      "riverside",
+      "home"
+    ]
+  }
+}

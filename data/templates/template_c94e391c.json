@@ -1,0 +1,20 @@
+{
+  "template_id": "c94e391c",
+  "type": "secret",
+  "text": "{speaker_name} whispers: 'I know about the {secret} at {place}.'",
+  "variables": [
+    "speaker_name",
+    "secret",
+    "place"
+  ],
+  "conditions": {
+    "speaker_name": [
+      "name"
+    ],
+    "place": [
+      "tavern",
+      "riverside",
+      "forest"
+    ]
+  }
+}

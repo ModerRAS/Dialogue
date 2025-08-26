@@ -1,0 +1,20 @@
+{
+  "template_id": "47b7cbdc",
+  "type": "rumor",
+  "text": "'Heard a {relation} was asking about {secret},' {speaker_name} mentions.",
+  "variables": [
+    "relation",
+    "secret",
+    "speaker_name"
+  ],
+  "conditions": {
+    "relation": [
+      "merchant",
+      "stranger",
+      "friend"
+    ],
+    "speaker_name": [
+      "name"
+    ]
+  }
+}

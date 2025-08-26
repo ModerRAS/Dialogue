@@ -1,0 +1,29 @@
+{
+  "template_id": "4eb888cd",
+  "type": "daily",
+  "text": "'Another {time_of_day} in {place},' {speaker_name} sighs to {listener_name}.",
+  "variables": [
+    "time_of_day",
+    "place",
+    "speaker_name",
+    "listener_name"
+  ],
+  "conditions": {
+    "time_of_day": [
+      "dusk",
+      "morning",
+      "noon"
+    ],
+    "place": [
+      "street",
+      "work",
+      "home"
+    ],
+    "speaker_name": [
+      "name"
+    ],
+    "listener_name": [
+      "name"
+    ]
+  }
+}

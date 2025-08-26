@@ -1,0 +1,23 @@
+{
+  "template_id": "c5b9bd51",
+  "type": "daily",
+  "text": "'Seen any {relation} around?' {speaker_name} questions {listener_name}.",
+  "variables": [
+    "relation",
+    "speaker_name",
+    "listener_name"
+  ],
+  "conditions": {
+    "relation": [
+      "family",
+      "friend",
+      "authority"
+    ],
+    "speaker_name": [
+      "name"
+    ],
+    "listener_name": [
+      "name"
+    ]
+  }
+}

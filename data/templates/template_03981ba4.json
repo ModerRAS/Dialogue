@@ -1,0 +1,23 @@
+{
+  "template_id": "03981ba4",
+  "type": "daily",
+  "text": "{speaker_name} nods to {listener_name}: '{weather} weather today, huh?'",
+  "variables": [
+    "speaker_name",
+    "listener_name",
+    "weather"
+  ],
+  "conditions": {
+    "speaker_name": [
+      "name"
+    ],
+    "listener_name": [
+      "name"
+    ],
+    "weather": [
+      "rainy",
+      "sunny",
+      "cloudy"
+    ]
+  }
+}
