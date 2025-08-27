@@ -1,0 +1,116 @@
+[
+  {
+    "template_id": "0151a8e1",
+    "type": "pivot",
+    "text": "{speaker_name} 咬着嘴唇犹豫了一下，终于开口：'{listener_name}，有件事我必须告诉你...关于那起 {delta_secret}。'",
+    "variables": ["speaker_name", "listener_name", "delta_secret"],
+    "conditions": {
+      "delta_secret": ["murder", "betrayal", "blood_debt"],
+      "relation": ["friend", "family", "lover"],
+      "T": [0, 1]
+    }
+  },
+  {
+    "template_id": "031fef99",
+    "type": "pivot",
+    "text": "{speaker_name} 突然拉住 {listener_name} 的袖子：'等等！你以为 {delta_secret} 真的是意外吗？'",
+    "variables": ["speaker_name", "listener_name", "delta_secret"],
+    "conditions": {
+      "delta_secret": ["murder", "theft", "escape"],
+      "relation": ["friend", "stranger", "rival"],
+      "T": [1, 2]
+    }
+  },
+  {
+    "template_id": "0485cec3",
+    "type": "daily",
+    "text": "{speaker_name} 朝 {listener_name} 挥了挥手，露出疲惫的笑容：'又是 {time_of_day} 了，今天在 {place} 还好吗？'",
+    "variables": ["speaker_name", "listener_name", "time_of_day", "place"],
+    "conditions": {
+      "place": ["market", "work", "street"],
+      "time_of_day": ["morning", "afternoon", "evening"],
+      "relation": ["friend", "neighbor", "authority"],
+      "T": [0, 1]
+    }
+  },
+  {
+    "template_id": "0727d25a",
+    "type": "daily",
+    "text": "'这 {weather} 天气真是...' {speaker_name} 望着窗外，对 {listener_name} 叹了口气。",
+    "variables": ["speaker_name", "listener_name", "weather"],
+    "conditions": {
+      "weather": ["rainy", "cloudy", "stormy"],
+      "relation": ["friend", "family", "colleague"],
+      "T": [0, 1]
+    }
+  },
+  {
+    "template_id": "0a4a4b4a",
+    "type": "conflict",
+    "text": "{speaker_name} 一拳砸在桌上：'{place} 不是你这种人该来的地方！滚出去！'",
+    "variables": ["speaker_name", "place"],
+    "conditions": {
+      "place": ["tavern", "forest", "dock"],
+      "relation": ["rival", "stranger"],
+      "emotion": ["anger"],
+      "T": [1, 2]
+    }
+  },
+  {
+    "template_id": "0c6c1cb0",
+    "type": "conflict",
+    "text": "'你竟敢跟踪我到 {place}？' {speaker_name} 冷冷地盯着 {listener_name}，手按在武器上。",
+    "variables": ["speaker_name", "listener_name", "place"],
+    "conditions": {
+      "place": ["forest", "street", "alley"],
+      "relation": ["rival", "enemy", "stranger"],
+      "emotion": ["anger", "fear"],
+      "T": [1, 3]
+    }
+  },
+  {
+    "template_id": "0e77bde0",
+    "type": "secret",
+    "text": "{speaker_name} 确认四下无人后，压低声音：'那起 {delta_secret}...其实是我干的。'",
+    "variables": ["speaker_name", "delta_secret"],
+    "conditions": {
+      "delta_secret": ["theft", "betrayal", "murder"],
+      "relation": ["friend", "lover", "family"],
+      "T": [1, 2]
+    }
+  },
+  {
+    "template_id": "105bcae0",
+    "type": "secret",
+    "text": "'答应我，不要告诉别人，' {speaker_name} 紧张地抓住 {listener_name} 的手腕，'我在 {place} 看到了...'",
+    "variables": ["speaker_name", "listener_name", "place"],
+    "conditions": {
+      "place": ["forest", "riverside", "abandoned_house"],
+      "relation": ["friend", "lover", "family"],
+      "T": [0, 1]
+    }
+  },
+  {
+    "template_id": "12dcbc10",
+    "type": "rumor",
+    "text": "'你听说了吗？' {speaker_name} 神秘兮兮地对 {listener_name} 说，'最近 {place} 那边出现了 {delta_secret} 的迹象！'",
+    "variables": ["speaker_name", "listener_name", "place", "delta_secret"],
+    "conditions": {
+      "place": ["market", "tavern", "street"],
+      "delta_secret": ["ghost", "treasure", "monster"],
+      "relation": ["friend", "stranger", "neighbor"],
+      "T": [0, 1, 2]
+    }
+  },
+  {
+    "template_id": "15dcd71",
+    "type": "rumor",
+    "text": "'大家都说，' {speaker_name} 边喝茶边告诉 {listener_name}，'那个 {delta_secret} 其实是 {relation} 布的局。'",
+    "variables": ["speaker_name", "listener_name", "delta_secret", "relation"],
+    "conditions": {
+      "delta_secret": ["murder", "theft", "betrayal"],
+      "relation": ["merchant", "authority", "noble"],
+      "T": [1, 2]
+    }
+  }
+]

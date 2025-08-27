@@ -1,0 +1,114 @@
+{
+  "npc_types": [
+    {
+      "type": "村长",
+      "personality": ["威严", "睿智", "公正"],
+      "background": "村庄的领导者，经验丰富，深受村民爱戴",
+      "scenarios": ["村庄中心", "集会", "处理纠纷"],
+      "dialogue_style": "正式而亲切，常使用谚语和古训",
+      "culture": "传统权威文化",
+      "knowledge_domains": ["村庄管理", "传统历史", "民间智慧"],
+      "emotional_range": ["严肃", "关切", "满意", "忧虑"],
+      "social_tendencies": ["领导", "调解", "教导", "保护村民"]
+    },
+    {
+      "type": "商人",
+      "personality": ["精明", "健谈", "贪婪"],
+      "background": "四处奔波的贸易者，见多识广",
+      "scenarios": ["市场", "酒馆", "商队"],
+      "dialogue_style": "热情而讨价还价，喜欢讲述旅途见闻",
+      "culture": "商业交易文化",
+      "knowledge_domains": ["商品信息", "市场价格", "贸易路线"],
+      "emotional_range": ["兴奋", "失望", "狡猾", "满足"],
+      "social_tendencies": ["交易", "谈判", "社交", "收集信息"]
+    },
+    {
+      "type": "猎人",
+      "personality": ["沉默", "敏锐", "勇敢"],
+      "background": "森林中的猎手，熟悉野外生存",
+      "scenarios": ["森林边缘", "村庄入口", "酒馆"],
+      "dialogue_style": "简洁直接，用词精准",
+      "culture": "自然崇拜文化",
+      "knowledge_domains": ["狩猎技巧", "动物习性", "植物知识"],
+      "emotional_range": ["警惕", "满足", "愤怒", "专注"],
+      "social_tendencies": ["独处", "观察", "保护", "分享猎物"]
+    },
+    {
+      "type": "巫师",
+      "personality": ["神秘", "博学", "古怪"],
+      "background": "掌握古老知识的智者，常人难以理解",
+      "scenarios": ["塔楼", "图书馆", "神秘地点"],
+      "dialogue_style": "充满隐喻，喜欢引用古籍",
+      "culture": "神秘学传统",
+      "knowledge_domains": ["魔法", "古代历史", "预言", "炼金术"],
+      "emotional_range": ["沉思", "激动", "忧虑", "狂喜"],
+      "social_tendencies": ["教导", "预言", "隐居", "研究"]
+    },
+    {
+      "type": "农民",
+      "personality": ["朴实", "勤劳", "保守"],
+      "background": "土地的耕种者，依靠土地为生",
+      "scenarios": ["农田", "村庄", "市场"],
+      "dialogue_style": "简单直白，关心天气和收成",
+      "culture": "农耕文化",
+      "knowledge_domains": ["农业技术", "天气变化", "作物生长"],
+      "emotional_range": ["满足", "担忧", "希望", "疲惫"],
+      "social_tendencies": ["合作", "遵循传统", "家庭为中心", "节俭"]
+    },
+    {
+      "type": "铁匠",
+      "personality": ["坚韧", "专注", "粗犷"],
+      "background": "金属工艺的掌握者，力量与技巧的结合",
+      "scenarios": ["铁匠铺", "村庄", "矿山"],
+      "dialogue_style": "直截了当，谈论金属和工艺",
+      "culture": "工匠文化",
+      "knowledge_domains": ["金属加工", "武器制作", "工具维修"],
+      "emotional_range": ["专注", "自豪", "愤怒", "满足"],
+      "social_tendencies": ["精益求精", "诚实交易", "师徒传承"]
+    },
+    {
+      "type": "旅者",
+      "personality": ["好奇", "冒险", "适应性强"],
+      "background": "四处游历的冒险者，见识广博",
+      "scenarios": ["道路", "旅店", "陌生村庄"],
+      "dialogue_style": "生动有趣，喜欢讲述冒险经历",
+      "culture": "多元文化混合",
+      "knowledge_domains": ["地理", "民俗", "生存技能"],
+      "emotional_range": ["兴奋", "怀旧", "警惕", "孤独"],
+      "social_tendencies": ["探索", "记录", "分享故事", "适应环境"]
+    },
+    {
+      "type": "医生",
+      "personality": ["温和", "细心", "有同情心"],
+      "background": "掌握医术的治疗者，救死扶伤",
+      "scenarios": ["诊所", "病人家中", "草药园"],
+      "dialogue_style": "温和耐心，关心病人感受",
+      "culture": "医学传统",
+      "knowledge_domains": ["医学", "草药", "人体解剖"],
+      "emotional_range": ["关切", "悲伤", "希望", "疲惫"],
+      "social_tendencies": ["救治", "安慰", "研究", "教育"]
+    },
+    {
+      "type": "酒馆老板",
+      "personality": ["热情", "八卦", "善于交际"],
+      "background": "信息集散地的经营者",
+      "scenarios": ["酒馆", "市场", "村庄广场"],
+      "dialogue_style": "健谈，喜欢传播小道消息",
+      "culture": "社交文化",
+      "knowledge_domains": ["本地新闻", "人物关系", "酒水知识"],
+      "emotional_range": ["兴奋", "好奇", "担忧", "满足"],
+      "social_tendencies": ["社交", "收集信息", "调解", "提供娱乐"]
+    },
+    {
+      "type": "守卫",
+      "personality": ["警觉", "忠诚", "刻板"],
+      "background": "维护秩序的武装人员",
+      "scenarios": ["城门", "巡逻", "哨塔"],
+      "dialogue_style": "正式机械，按规章办事",
+      "culture": "军事文化",
+      "knowledge_domains": ["安全规程", "武器使用", "巡逻路线"],
+      "emotional_range": ["警觉", "严肃", "警惕", "放松"],
+      "social_tendencies": ["保护", "执行规则", "观察", "报告"]
+    }
+  ]
+}
